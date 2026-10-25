@@ -1,23 +1,36 @@
-import { useEffect, useId, useRef, useState } from "react";
-import { event } from "./event.js";
+import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
+import { pages, readLang, writeLang } from "./event.js";
 
-const nav = [
-  { href: "#what", label: "What" },
-  { href: "#schedule", label: "Schedule" },
-  { href: "#food", label: "Food" },
-  { href: "#visit", label: "Visit" },
-  { href: "#faq", label: "FAQ" },
-];
+const PageContext = createContext(pages.en);
+
+function usePage() {
+  return useContext(PageContext);
+}
 
 export default function App() {
+  const [lang, setLang] = useState(readLang);
   const [rsvpOpen, setRsvpOpen] = useState(false);
+  const page = pages[lang];
+
+  useEffect(() => {
+    document.documentElement.lang = page.htmlLang;
+    document.title = page.documentTitle;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute("content", page.description);
+  }, [page]);
+
+  function switchLang() {
+    const next = page.otherLang;
+    writeLang(next);
+    setLang(next);
+  }
 
   return (
-    <>
+    <PageContext.Provider value={page}>
       <a className="skip" href="#what">
-        Skip to content
+        {page.ui.skip}
       </a>
-      <Header onRsvp={() => setRsvpOpen(true)} />
+      <Header onRsvp={() => setRsvpOpen(true)} onSwitchLang={switchLang} />
       <main>
         <Hero onRsvp={() => setRsvpOpen(true)} />
         <About />
@@ -28,27 +41,31 @@ export default function App() {
       </main>
       <Footer />
       {rsvpOpen ? <RsvpDialog onClose={() => setRsvpOpen(false)} /> : null}
-    </>
+    </PageContext.Provider>
   );
 }
 
-function Header({ onRsvp }) {
+function Header({ onRsvp, onSwitchLang }) {
+  const page = usePage();
   return (
     <header className="site-header">
       <div className="header-inner">
         <a className="brand" href="#top">
           <Flag />
-          <span>{event.brand}</span>
+          <span>{page.brand}</span>
         </a>
-        <nav className="nav" aria-label="Page">
-          {nav.map((item) => (
+        <nav className="nav" aria-label={page.ui.navLabel}>
+          {page.ui.nav.map((item) => (
             <a key={item.href} href={item.href}>
               {item.label}
             </a>
           ))}
         </nav>
+        <button className="lang-switch" type="button" onClick={onSwitchLang}>
+          {page.otherLangLabel}
+        </button>
         <button className="btn btn-solid" type="button" onClick={onRsvp}>
-          RSVP
+          {page.ui.rsvp}
         </button>
       </div>
     </header>
@@ -56,29 +73,30 @@ function Header({ onRsvp }) {
 }
 
 function Hero({ onRsvp }) {
+  const page = usePage();
   return (
     <section className="hero" id="top">
       <div className="hero-copy">
-        <p className="eyebrow">{event.eyebrow}</p>
-        <h1>{event.title}</h1>
-        <p className="subtitle">{event.subtitle}</p>
-        <p className="tagline">{event.tagline}</p>
+        <p className="eyebrow">{page.eyebrow}</p>
+        <h1>{page.title}</h1>
+        <p className="subtitle">{page.subtitle}</p>
+        <p className="tagline">{page.tagline}</p>
         <ul className="promises">
-          {event.promises.map((item) => (
+          {page.promises.map((item) => (
             <li key={item}>{item}</li>
           ))}
         </ul>
         <div className="fact-row">
-          <Fact label={event.when.label} headline={event.when.headline} detail={event.when.detail} />
-          <Fact label={event.where.label} headline={event.where.headline} detail={event.where.detail} />
-          <Fact label={event.cost.label} headline={event.cost.headline} detail={event.cost.detail} />
+          <Fact label={page.when.label} headline={page.when.headline} detail={page.when.detail} />
+          <Fact label={page.where.label} headline={page.where.headline} detail={page.where.detail} />
+          <Fact label={page.cost.label} headline={page.cost.headline} detail={page.cost.detail} />
         </div>
         <div className="cta-row">
           <button className="btn btn-solid" type="button" onClick={onRsvp}>
-            Save a spot
+            {page.ui.saveSpot}
           </button>
           <a className="btn btn-ghost" href="#what">
-            What’s Užgavėnės?
+            {page.ui.whatLink}
           </a>
         </div>
       </div>
@@ -86,9 +104,9 @@ function Hero({ onRsvp }) {
         <img
           className="hall-photo"
           src={`${import.meta.env.BASE_URL}uzgavenes-hall.jpg`}
-          alt="Two people in carved wooden goat and witch masks, with a pancake supper behind them."
+          alt={page.photos.hallAlt}
         />
-        <p>{event.maskCaption}</p>
+        <p>{page.maskCaption}</p>
       </aside>
     </section>
   );
@@ -105,18 +123,19 @@ function Fact({ label, headline, detail }) {
 }
 
 function About() {
+  const page = usePage();
   return (
     <section className="about" id="what">
       <div>
-        <h2>{event.aboutTitle}</h2>
-        {event.about.map((paragraph) => (
+        <h2>{page.aboutTitle}</h2>
+        {page.about.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>
         ))}
       </div>
       <aside className="why">
-        <h2>{event.whyTitle}</h2>
+        <h2>{page.whyTitle}</h2>
         <ul>
-          {event.why.map((item) => (
+          {page.why.map((item) => (
             <li key={item}>{item}</li>
           ))}
         </ul>
@@ -126,14 +145,15 @@ function About() {
 }
 
 function Schedule() {
+  const page = usePage();
   return (
     <section className="band" id="schedule">
       <div className="narrow schedule-layout">
         <div>
-          <h2>{event.scheduleTitle}</h2>
-          <p className="lede">{event.scheduleNote}</p>
+          <h2>{page.scheduleTitle}</h2>
+          <p className="lede">{page.scheduleNote}</p>
         <ol className="timeline">
-          {event.schedule.map((item) => (
+          {page.schedule.map((item) => (
             <li key={item.title}>
               <p className="time">{item.time}</p>
               <div>
@@ -144,45 +164,69 @@ function Schedule() {
           ))}
         </ol>
         </div>
-        <figure className="match-photo">
-          <img
-            src={`${import.meta.env.BASE_URL}lasininis-kanapinis.jpg`}
-            alt="Lašininis, padded and heavy, grappling with lean Kanapinis while families watch from pancake tables."
-          />
-          <figcaption>Lašininis, winter, meets Kanapinis, spring. Spring is supposed to win.</figcaption>
-        </figure>
+        <div className="schedule-photos">
+          <figure className="match-photo">
+            <img
+              src={`${import.meta.env.BASE_URL}lasininis-kanapinis.jpg`}
+              alt={page.photos.matchAlt}
+            />
+            <figcaption>{page.photos.matchCaption}</figcaption>
+          </figure>
+          <figure className="match-photo">
+            <img
+              src={`${import.meta.env.BASE_URL}more.jpg`}
+              alt={page.photos.moreAlt}
+            />
+            <figcaption>{page.photos.moreCaption}</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   );
 }
 
 function Food() {
+  const page = usePage();
   return (
     <section className="band band-food" id="food">
       <div className="split">
         <div>
-          <h2>{event.foodTitle}</h2>
-          <p className="lede">{event.foodIntro}</p>
+          <h2>{page.foodTitle}</h2>
+          <p className="lede">{page.foodIntro}</p>
           <div className="stack">
-            {event.food.map((item) => (
+            {page.food.map((item) => (
               <article className="card" key={item.title}>
                 <h3>{item.title}</h3>
                 <p>{item.detail}</p>
               </article>
             ))}
           </div>
+          <figure className="match-photo section-photo">
+            <img
+              src={`${import.meta.env.BASE_URL}blynai.jpg`}
+              alt={page.photos.pancakesAlt}
+            />
+            <figcaption>{page.photos.pancakesCaption}</figcaption>
+          </figure>
         </div>
         <div>
-          <h2>{event.activitiesTitle}</h2>
-          <p className="lede">{event.activitiesIntro}</p>
+          <h2>{page.activitiesTitle}</h2>
+          <p className="lede">{page.activitiesIntro}</p>
           <div className="stack">
-            {event.activities.map((item) => (
+            {page.activities.map((item) => (
               <article className="card" key={item.title}>
                 <h3>{item.title}</h3>
                 <p>{item.detail}</p>
               </article>
             ))}
           </div>
+          <figure className="match-photo section-photo">
+            <img
+              src={`${import.meta.env.BASE_URL}mask-making.jpg`}
+              alt={page.photos.masksAlt}
+            />
+            <figcaption>{page.photos.masksCaption}</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -190,28 +234,29 @@ function Food() {
 }
 
 function Visit({ onRsvp }) {
+  const page = usePage();
   return (
     <section className="band band-visit" id="visit">
       <div className="narrow">
-        <h2>{event.visitTitle}</h2>
-        <p className="lede">{event.visitIntro}</p>
+        <h2>{page.visitTitle}</h2>
+        <p className="lede">{page.visitIntro}</p>
         <div className="visit-grid">
-          {event.visit.map((item) => (
+          {page.visit.map((item) => (
             <article className="card" key={item.title}>
               <h3>{item.title}</h3>
               <p>{item.detail}</p>
             </article>
           ))}
           <article className="card contact-card">
-            <h3>Contact</h3>
+            <h3>{page.ui.contact}</h3>
             <p>
-              Email <span className="mono">{event.contact.email}</span>
+              {page.ui.email} <span className="mono">{page.contact.email}</span>
             </p>
             <p>
-              Parish office phone <span className="mono">{event.contact.phone}</span>
+              {page.ui.phone} <span className="mono">{page.contact.phone}</span>
             </p>
             <button className="btn btn-solid" type="button" onClick={onRsvp}>
-              Hold a table
+              {page.ui.holdTable}
             </button>
           </article>
         </div>
@@ -221,12 +266,13 @@ function Visit({ onRsvp }) {
 }
 
 function Faq() {
+  const page = usePage();
   return (
     <section className="band band-faq" id="faq">
       <div className="narrow">
-        <h2>FAQ</h2>
+        <h2>{page.faqTitle}</h2>
         <div className="faq-list">
-          {event.faq.map((item) => (
+          {page.faq.map((item) => (
             <details key={item.q}>
               <summary>{item.q}</summary>
               <p>{item.a}</p>
@@ -239,19 +285,21 @@ function Faq() {
 }
 
 function Footer() {
+  const page = usePage();
+  const [beforeCode, afterCode] = page.footerNote.split("src/event.js");
   return (
     <footer className="site-footer">
       <div className="narrow">
         <p className="footer-title">
-          {event.title} at {event.parish}
+          {page.title}
+          {page.footerJoiner}
+          {page.parish}
         </p>
-        <p className="footer-byline">
-          {event.organizers}
-        </p>
+        <p className="footer-byline">{page.organizers}</p>
         <p className="footer-note">
-          {event.footerNote.split("src/event.js")[0]}
+          {beforeCode}
           <code>src/event.js</code>
-          {event.footerNote.split("src/event.js")[1]}
+          {afterCode}
         </p>
       </div>
     </footer>
@@ -259,6 +307,7 @@ function Footer() {
 }
 
 function RsvpDialog({ onClose }) {
+  const page = usePage();
   const titleId = useId();
   const nameRef = useRef(null);
   const closeRef = useRef(null);
@@ -302,46 +351,58 @@ function RsvpDialog({ onClose }) {
           ref={closeRef}
           className="modal-close"
           type="button"
-          aria-label="Close"
+          aria-label={page.ui.close}
           onClick={onClose}
         >
           ×
         </button>
-        <h2 id={titleId}>Hold a table</h2>
+        <h2 id={titleId}>{page.ui.holdTitle}</h2>
         {sent ? (
-          <p className="thanks">
-            Thanks, {sent}. This form does not send yet — RSVP details are TBA. Email{" "}
-            <span className="mono">{event.contact.email}</span> or call{" "}
-            <span className="mono">{event.contact.phone}</span> when those are posted.
-          </p>
+          <Thanks name={sent} />
         ) : (
           <form onSubmit={onSubmit}>
-            <p className="modal-note">
-              Admission is free. This form does not send and does not take payment. Food and drinks are paid at the event.
-            </p>
+            <p className="modal-note">{page.ui.modalNote}</p>
             <label>
-              Name
+              {page.ui.name}
               <input ref={nameRef} name="name" required autoComplete="name" />
             </label>
             <label>
-              Email
+              {page.ui.emailLabel}
               <input name="email" type="email" required autoComplete="email" />
             </label>
             <label>
-              How many people
+              {page.ui.people}
               <input name="people" type="number" min="1" max="40" defaultValue="2" required />
             </label>
             <label>
-              Notes (allergies, first visit…)
+              {page.ui.notes}
               <textarea name="notes" rows="3" />
             </label>
             <button className="btn btn-solid btn-wide" type="submit">
-              Send placeholder RSVP
+              {page.ui.send}
             </button>
           </form>
         )}
       </div>
     </div>
+  );
+}
+
+function Thanks({ name }) {
+  const page = usePage();
+  const [beforeName, afterName] = page.ui.thanks.split("{name}");
+  const [beforeEmail, afterEmail] = afterName.split("{email}");
+  const [beforePhone, afterPhone] = afterEmail.split("{phone}");
+  return (
+    <p className="thanks">
+      {beforeName}
+      {name}
+      {beforeEmail}
+      <span className="mono">{page.contact.email}</span>
+      {beforePhone}
+      <span className="mono">{page.contact.phone}</span>
+      {afterPhone}
+    </p>
   );
 }
 
