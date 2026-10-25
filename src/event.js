@@ -24,7 +24,7 @@ export const pages = {
     where: {
       label: "Where",
       headline: "St. Casimir Lithuanian Parish",
-      detail: "Parish hall at St. Casimir",
+      detail: "18022 Neff Rd, Cleveland, Ohio",
     },
     cost: {
       label: "Cost",
@@ -32,8 +32,8 @@ export const pages = {
       detail: "Food and drinks, including alcohol, are for sale.",
     },
     contact: {
-      email: "uzgavenes@[parish-domain-tba].org",
-      phone: "[Parish office phone TBA]",
+      email: "jackie@saintcasimirparish.org",
+      phone: "(216) 481-3157",
     },
     maskCaption: "A mask is part of the custom. Spare ones are at the door.",
     aboutTitle: "What is Užgavėnės?",
@@ -54,7 +54,7 @@ export const pages = {
       {
         time: "After church",
         title: "Doors open",
-        detail: "Name tags at the door. Spare masks if you did not bring one.",
+        detail: "Spare masks if you did not bring one.",
       },
       {
         time: "Time TBA",
@@ -141,19 +141,19 @@ export const pages = {
     ],
     visitTitle: "The hall",
     visitIntro:
-      "Sunday, February 7, in the parish hall after church. Address, parking, and phones are still being confirmed.",
+      "Sunday, February 7, in the parish hall after church, at 18022 Neff Rd in Cleveland.",
     visit: [
       {
         title: "Address",
-        detail: "St. Casimir Lithuanian Parish. Street address TBA. City TBA. Use the hall entrance.",
+        detail: "St. Casimir Lithuanian Parish, 18022 Neff Rd, Cleveland, Ohio 44119. Use the hall entrance.",
       },
       {
         title: "Parking",
-        detail: "Lot and street parking TBA. Leave the accessible spaces by the door.",
+        detail: "Park on the parish grounds. Leave the accessible spaces by the door.",
       },
       {
         title: "Getting here",
-        detail: "Directions TBA. Follow signs for the hall once you are on the campus.",
+        detail: "The church is on Neff Road in Collinwood. Parish site: saintcasimirparish.org.",
       },
     ],
     faqTitle: "FAQ",
@@ -185,7 +185,7 @@ export const pages = {
     ],
     footerJoiner: " at ",
     footerNote:
-      "Clock times past “after church,” the address, and phones are still placeholders — edit src/event.js when you know them. Tradition notes follow public descriptions of Užgavėnės (masks, Lašininis and Kanapinis, Morė, pancakes).",
+      "Clock times past “after church” are still placeholders — edit src/event.js when you know them. Tradition notes follow public descriptions of Užgavėnės (masks, Lašininis and Kanapinis, Morė, pancakes).",
     photos: {
       hallAlt: "Two people in carved wooden goat and witch masks, with a pancake supper behind them.",
       matchAlt:
@@ -220,7 +220,7 @@ export const pages = {
       close: "Close",
       holdTitle: "Hold a table",
       thanks:
-        "Thanks, {name}. This form does not send yet — RSVP details are TBA. Email {email} or call {phone} when those are posted.",
+        "Thanks, {name}. This form does not send yet. Email {email} or call the parish office at {phone}.",
       modalNote:
         "Admission is free. This form does not send and does not take payment. Food and drinks are paid at the event.",
       name: "Name",
@@ -255,7 +255,7 @@ export const pages = {
     where: {
       label: "Kur",
       headline: "Šv. Kazimiero lietuvių parapija",
-      detail: "Parapijos salė",
+      detail: "18022 Neff Rd, Cleveland, Ohio",
     },
     cost: {
       label: "Kaina",
@@ -263,8 +263,8 @@ export const pages = {
       detail: "Maistas ir gėrimai, taip pat alkoholiniai, parduodami.",
     },
     contact: {
-      email: "uzgavenes@[parish-domain-tba].org",
-      phone: "[Parapijos raštinės telefonas bus]",
+      email: "jackie@saintcasimirparish.org",
+      phone: "(216) 481-3157",
     },
     maskCaption: "Kaukė priklauso papročiui. Atsarginių yra prie durų.",
     aboutTitle: "Kas yra Užgavėnės?",
@@ -285,7 +285,7 @@ export const pages = {
       {
         time: "Po Mišių",
         title: "Durys atsidaro",
-        detail: "Vardų kortelės prie durų. Atsarginės kaukės, jei savos neatnešėte.",
+        detail: "Atsarginės kaukės, jei savos neatnešėte.",
       },
       {
         time: "Laikas bus",
@@ -371,21 +371,20 @@ export const pages = {
     ],
     visitTitle: "Salė",
     visitIntro:
-      "Vasario 7 d., sekmadienį, parapijos salėje po Mišių. Adresas, aikštelė ir telefonai dar tikslinami.",
+      "Vasario 7 d., sekmadienį, parapijos salėje po Mišių, 18022 Neff Rd, Klyvlende.",
     visit: [
       {
         title: "Adresas",
         detail:
-          "Šv. Kazimiero lietuvių parapija. Gatvės adresas bus patikslintas. Miestas bus patikslintas. Eikite pro salės įėjimą.",
+          "Šv. Kazimiero lietuvių parapija, 18022 Neff Rd, Cleveland, Ohio 44119. Eikite pro salės įėjimą.",
       },
       {
         title: "Stovėjimas",
-        detail:
-          "Aikštelė ir gatvės stovėjimas bus patikslinti. Palikite neįgaliųjų vietas prie durų.",
+        detail: "Statykite parapijos kieme. Palikite neįgaliųjų vietas prie durų.",
       },
       {
         title: "Kaip atvykti",
-        detail: "Nuorodos bus patikslintos. Jau kieme sekite ženklus į salę.",
+        detail: "Bažnyčia yra Neff Road, Collinwood. Parapijos svetainė: saintcasimirparish.org.",
       },
     ],
     faqTitle: "Klausimai",
@@ -417,7 +416,7 @@ export const pages = {
     ],
     footerJoiner: " · ",
     footerNote:
-      "Laikai po „po Mišių“, adresas ir telefonai dar juodraštiniai — juos įrašykite src/event.js, kai žinosite. Papročio pastabos seka viešus Užgavėnių aprašymus (kaukės, Lašininis ir Kanapinis, Morė, blynai).",
+      "Laikai po „po Mišių“ dar juodraštiniai — juos įrašykite src/event.js, kai žinosite. Papročio pastabos seka viešus Užgavėnių aprašymus (kaukės, Lašininis ir Kanapinis, Morė, blynai).",
     photos: {
       hallAlt: "Du žmonės su drožtinėmis ožio ir raganos kaukėmis, už jų — blynų vakarienė.",
       matchAlt:
@@ -452,7 +451,7 @@ export const pages = {
       close: "Uždaryti",
       holdTitle: "Užlaikyti stalą",
       thanks:
-        "Ačiū, {name}. Ši forma dar nieko nesiunčia — registracijos duomenys bus patikslinti. Rašykite {email} arba skambinkite {phone}, kai jie bus paskelbti.",
+        "Ačiū, {name}. Ši forma dar nieko nesiunčia. Rašykite {email} arba skambinkite į parapijos raštinę {phone}.",
       modalNote:
         "Įėjimas laisvas. Ši forma nieko nesiunčia ir pinigų neima. Už maistą ir gėrimus mokama renginyje.",
       name: "Vardas",
