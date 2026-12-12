@@ -188,6 +188,8 @@ export const pages = {
       "Clock times past “after church” are still placeholders — edit src/event.js when you know them. Tradition notes follow public descriptions of Užgavėnės (masks, Lašininis and Kanapinis, Morė, pancakes).",
     photos: {
       hallAlt: "Two people in carved wooden goat and witch masks, with a pancake supper behind them.",
+      posterAlt:
+        "Illustrated Užgavėnės poster: masked devils, a goat, a bear, a crane, a stork and a wedding party in the snow, with fat Lašininis wrestling lean Kanapinis and the straw Morė behind them. Sunday, February 7, 2027, at the Lithuanian Club.",
       matchAlt:
         "Lašininis, padded and heavy, grappling with lean Kanapinis while families watch from pancake tables.",
       matchCaption: "Lašininis, winter, meets Kanapinis, spring. Spring is supposed to win.",
@@ -419,6 +421,8 @@ export const pages = {
       "Laikai po „po Mišių“ dar juodraštiniai — juos įrašykite src/event.js, kai žinosite. Papročio pastabos seka viešus Užgavėnių aprašymus (kaukės, Lašininis ir Kanapinis, Morė, blynai).",
     photos: {
       hallAlt: "Du žmonės su drožtinėmis ožio ir raganos kaukėmis, už jų — blynų vakarienė.",
+      posterAlt:
+        "Iliustruotas Užgavėnių plakatas: kaukėti velniai, ožys, meška, gervė, gandras ir vestuvininkai sniege, riebus Lašininis grumiasi su liesu Kanapiniu, už jų šiaudinė Morė. 2027 m. vasario 7 d., sekmadienis, Lietuvių klubas.",
       matchAlt:
         "Storas Lašininis grumiasi su liesu Kanapiniu, o šeimos žiūri nuo blynų stalų.",
       matchCaption: "Lašininis, žiema, susitinka Kanapinį, pavasarį. Laimėti turi pavasaris.",
