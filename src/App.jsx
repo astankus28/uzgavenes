@@ -102,9 +102,9 @@ function Hero({ onRsvp }) {
       </div>
       <aside className="mask-card">
         <img
-          className="hall-photo"
-          src={`${import.meta.env.BASE_URL}uzgavenes-hall.jpg`}
-          alt={page.photos.hallAlt}
+          className="hall-photo poster"
+          src={`${import.meta.env.BASE_URL}Gemini_Generated_Image_yirpcuyirpcuyirp.jpeg`}
+          alt={page.photos.posterAlt}
         />
         <p>{page.maskCaption}</p>
       </aside>
