@@ -623,3 +623,365 @@ textarea {
     gap: 1.6rem;
   }
 }
+
+/* ===== Carnival theme: matches the Užgavėnės poster ===== */
+:root {
+  --night: #1b2848;
+  --night-deep: #131d36;
+  --cream: #f6ecd6;
+  --card: #fffaf0;
+  --ink: #1a1410;
+  --flag-yellow: #fdb913;
+  --flag-green: #006a44;
+  --flag-red: #c1272d;
+  --burgundy: #c1272d;
+  --burgundy-deep: #9c1e23;
+  --green: #006a44;
+  --gold: #9c1e23;
+  --line: #1a1410;
+  --folk: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Crect width='40' height='16' fill='%23c1272d'/%3E%3Cpath d='M20 1 L31 8 L20 15 L9 8 Z' fill='%23fdb913'/%3E%3Cpath d='M20 5 L25 8 L20 11 L15 8 Z' fill='%23006a44'/%3E%3Crect x='0' y='7' width='4' height='2' fill='%23f6ecd6'/%3E%3Crect x='36' y='7' width='4' height='2' fill='%23f6ecd6'/%3E%3C/svg%3E");
+  background: var(--cream);
+}
+
+body {
+  background: var(--cream);
+}
+
+h1,
+h2 {
+  font-family: Rye, "Alfa Slab One", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+h2 {
+  color: var(--flag-red);
+  text-shadow: 2px 2px 0 rgba(253, 185, 19, 0.55);
+}
+
+/* Header */
+.site-header {
+  background: var(--night-deep);
+  border-bottom: 0;
+  backdrop-filter: none;
+}
+
+.site-header::after {
+  content: "";
+  display: block;
+  height: 10px;
+  background: var(--folk) repeat-x center / auto 10px;
+}
+
+.brand {
+  color: var(--flag-yellow);
+  font-family: Rye, Georgia, serif;
+  font-weight: 400;
+  font-size: 1.1rem;
+}
+
+.nav a,
+.lang-switch {
+  color: var(--cream);
+  font-family: Oswald, "Source Sans 3", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.nav a:hover,
+.nav a:focus-visible,
+.lang-switch:hover,
+.lang-switch:focus-visible {
+  color: var(--flag-yellow);
+}
+
+/* Buttons: chunky comic style */
+.btn {
+  font-family: Oswald, "Source Sans 3", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: 3px solid var(--ink);
+  border-radius: 6px;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.btn-solid {
+  background: var(--flag-red);
+  color: #fff;
+}
+
+.btn-solid:hover,
+.btn-solid:focus-visible {
+  background: var(--burgundy-deep);
+}
+
+.btn-ghost {
+  background: var(--flag-yellow);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus-visible {
+  background: #ffcb3d;
+}
+
+.site-header .btn {
+  box-shadow: 3px 3px 0 #000;
+  border-color: #000;
+}
+
+/* Hero: night-sky band like the poster */
+.hero {
+  position: relative;
+  color: var(--cream);
+  background: var(--night);
+  box-shadow: 0 0 0 100vmax var(--night);
+  clip-path: inset(0 -100vmax);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.55) 1.2px, transparent 1.6px),
+    radial-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 1.4px);
+  background-size: 46px 46px, 29px 29px;
+  background-position: 0 0, 13px 17px;
+  padding: 3.4rem 0 3.6rem;
+  align-items: center;
+}
+
+.hero .eyebrow {
+  display: inline-block;
+  background: var(--flag-yellow);
+  color: var(--ink);
+  font-family: Oswald, sans-serif;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.8rem;
+  border: 2px solid var(--ink);
+  transform: rotate(-1.5deg);
+}
+
+.hero h1 {
+  margin-top: 0.8rem;
+  color: var(--flag-yellow);
+  font-size: clamp(3rem, 7vw, 5.2rem);
+  line-height: 1;
+  -webkit-text-stroke: 2px var(--ink);
+  text-shadow: 4px 4px 0 var(--flag-red), 6px 6px 0 var(--ink);
+}
+
+.hero .subtitle {
+  display: inline-block;
+  margin: 1rem 0 1.1rem;
+  padding: 0.35rem 1.3rem;
+  background: var(--flag-green);
+  color: var(--flag-yellow);
+  font-family: Rye, Georgia, serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  clip-path: polygon(0 0, 100% 0, 97% 50%, 100% 100%, 0 100%, 3% 50%);
+}
+
+.hero .tagline {
+  color: var(--cream);
+  font-size: 1.2rem;
+}
+
+.hero .promises li {
+  color: var(--ink);
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.2rem 0.75rem;
+  font-family: Oswald, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.85rem;
+}
+
+/* Cards with a comic outline */
+.fact,
+.card,
+.timeline li,
+details {
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--ink);
+  color: var(--ink);
+}
+
+.fact-label {
+  color: var(--flag-red);
+  font-family: Oswald, sans-serif;
+  font-size: 0.8rem;
+}
+
+.fact-headline {
+  font-family: Oswald, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.fact-detail {
+  color: #4a4038;
+}
+
+/* Poster in the hero */
+.mask-card {
+  background: var(--cream);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  border-radius: 6px;
+  box-shadow: 8px 8px 0 var(--flag-red), 12px 12px 0 var(--ink);
+  transform: rotate(1.5deg);
+}
+
+.hall-photo.poster {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.mask-card p {
+  color: var(--ink);
+  padding-top: 0.75rem;
+  font-weight: 600;
+}
+
+/* Sections */
+.about,
+.band {
+  border-top: 0;
+}
+
+.band {
+  position: relative;
+  background: var(--cream);
+}
+
+.band::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: var(--folk) repeat-x center / auto 14px;
+}
+
+.band-food,
+.band-faq {
+  background: #efe0bd;
+}
+
+.why {
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 5px 5px 0 var(--flag-green);
+  padding: 1.3rem 1.4rem;
+  color: var(--ink);
+}
+
+.why h2 {
+  color: var(--flag-green);
+}
+
+.lede {
+  color: #3a3028;
+}
+
+.time {
+  display: inline-block;
+  background: var(--flag-yellow);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  padding: 0.1rem 0.5rem;
+  font-family: Oswald, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  align-self: start;
+  justify-self: start;
+  text-align: center;
+}
+
+.match-photo img {
+  border: 3px solid var(--ink);
+  border-radius: 6px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.match-photo figcaption {
+  font-style: italic;
+}
+
+summary {
+  font-family: Oswald, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+summary::before {
+  color: var(--flag-red);
+}
+
+/* Footer */
+.site-footer {
+  position: relative;
+  background: var(--night-deep);
+  color: var(--cream);
+  border-top: 0;
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: var(--folk) repeat-x center / auto 14px;
+}
+
+.footer-title {
+  font-family: Rye, Georgia, serif;
+  color: var(--flag-yellow);
+}
+
+.site-footer .footer-byline,
+.site-footer .footer-note {
+  color: #d9cfb8;
+}
+
+/* Dialog */
+.modal {
+  border: 4px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 8px 8px 0 var(--ink);
+  background: var(--card);
+}
+
+@media (max-width: 860px) {
+  .mask-card {
+    transform: none;
+    max-width: 420px;
+    margin-inline: auto;
+  }
+  .hero h1 {
+    -webkit-text-stroke: 1.5px var(--ink);
+    text-shadow: 3px 3px 0 var(--flag-red), 4px 4px 0 var(--ink);
+  }
+}
