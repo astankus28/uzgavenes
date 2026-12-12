@@ -43,7 +43,6 @@ export const pages = {
     ],
     whyTitle: "If this is your first time",
     why: [
-      "Children take part — masks, a short parade, pancakes — and so do their parents. It is one evening, not a kids’ program with adults waiting in the hall.",
       "The custom is explained as it happens, so a first visit is enough.",
       "Expect a community supper with a folk story in the middle of it: loud in places, ordinary in others.",
       "Lithuanian families, neighbors, and first-time guests sit at the same tables.",
@@ -116,7 +115,7 @@ export const pages = {
       },
       {
         title: "The bar",
-        detail: "Alcohol is for sale. This is a family afternoon; drinks are for the adults.",
+        detail: "Alcohol is for sale to guests 21 and over.",
       },
       {
         title: "Allergens",
@@ -129,7 +128,7 @@ export const pages = {
       {
         title: "Make a mask",
         detail:
-          "Paper, paint, and glue, set out early so it can dry. Children usually start here; adults are welcome at the table.",
+          "Paper, paint, and glue, set out early so it can dry.",
       },
       {
         title: "What people wear",
@@ -138,10 +137,6 @@ export const pages = {
       {
         title: "The match",
         detail: "Winter against spring, played in the hall so everyone can follow it.",
-      },
-      {
-        title: "For children",
-        detail: "Short folk games if the floor is clear. Younger children stay with an adult.",
       },
       {
         title: "A portrait",
@@ -180,16 +175,12 @@ export const pages = {
         a: "Comfortable clothes. A mask is part of the custom; a full costume is optional.",
       },
       {
-        q: "Can young children come?",
-        a: "Yes, with an adult. Some masks are meant to look fierce, and the hall gets noisy. Stroller space is TBA.",
-      },
-      {
         q: "How do tickets and RSVP work?",
         a: "Admission details are coming soon. Food and drinks, including alcohol, are for sale at the event. RSVP and table reservations open soon; questions go to info@uzgavenes.com.",
       },
       {
         q: "Will Morė be burned?",
-        a: "Only if the club’s rules and the weather allow an outdoor fire. Otherwise the send-off stays indoors. Children stay with an adult either way.",
+        a: "Only if the club’s rules and the weather allow an outdoor fire. Otherwise the send-off stays indoors.",
       },
     ],
     footerJoiner: " at ",
@@ -284,7 +275,6 @@ export const pages = {
     ],
     whyTitle: "Jei esate pirmą kartą",
     why: [
-      "Dalyvauja vaikai — kaukės, trumpa eisena, blynai — ir jų tėvai. Tai vienas vakaras, ne vaikų programa, kol suaugusieji laukia salėje.",
       "Paprotys paaiškinamas jam vykstant, tad užtenka ateiti pirmą kartą.",
       "Tai bendruomenės vakarienė su liaudies istorija viduryje: vietomis triukšminga, vietomis visai paprasta.",
       "Prie tų pačių stalų sėdi lietuvių šeimos, kaimynai ir svečiai pirmą kartą.",
@@ -357,7 +347,7 @@ export const pages = {
       },
       {
         title: "Baras",
-        detail: "Alkoholiniai gėrimai parduodami. Tai šeimų popietė; gėrimai skirti suaugusiesiems.",
+        detail: "Alkoholiniai gėrimai parduodami nuo 21 metų.",
       },
       {
         title: "Alergenai",
@@ -370,7 +360,7 @@ export const pages = {
       {
         title: "Pasidarykite kaukę",
         detail:
-          "Popierius, dažai ir klijai išdėliojami anksti, kad spėtų išdžiūti. Dažniausiai pradeda vaikai; suaugusieji prie stalo laukiami.",
+          "Popierius, dažai ir klijai išdėliojami anksti, kad spėtų išdžiūti.",
       },
       {
         title: "Kuo rengiamasi",
@@ -379,10 +369,6 @@ export const pages = {
       {
         title: "Dvikova",
         detail: "Žiema prieš pavasarį, suvaidinta salėje, kad visi suspėtų sekti.",
-      },
-      {
-        title: "Vaikams",
-        detail: "Trumpi liaudies žaidimai, jei aikštelė laisva. Mažesni vaikai lieka su suaugusiuoju.",
       },
       {
         title: "Nuotrauka",
@@ -422,16 +408,12 @@ export const pages = {
         a: "Patogiais drabužiais. Kaukė priklauso papročiui; visas kostiumas nebūtinas.",
       },
       {
-        q: "Ar gali ateiti mažesni vaikai?",
-        a: "Taip, su suaugusiuoju. Kai kurios kaukės tyčia rūsčios, o salėje būna triukšminga. Vietos vežimėliams dar tikslinamos.",
-      },
-      {
         q: "Kaip veikia bilietai ir registracija?",
         a: "Informacija apie įėjimą netrukus. Maistas ir gėrimai, taip pat alkoholiniai, parduodami renginyje. Registracija ir stalų rezervacija netrukus; klausimus siųskite info@uzgavenes.com.",
       },
       {
         q: "Ar Morė bus deginama?",
-        a: "Tik jei klubo taisyklės ir oras leidžia lauko ugnį. Kitaip išlydėjimas lieka viduje. Vaikai abiem atvejais lieka su suaugusiuoju.",
+        a: "Tik jei klubo taisyklės ir oras leidžia lauko ugnį. Kitaip išlydėjimas lieka viduje.",
       },
     ],
     footerJoiner: " · ",
