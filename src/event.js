@@ -15,7 +15,7 @@ export const pages = {
     tagline:
       "The last feast before Lent. Pancakes, masks, and a short play where spring beats winter.",
     eyebrow: "Sunday, February 7 · Lithuanian Club",
-    promises: ["Costume parade & contest", "Make your own mask", "All ages"],
+    promises: ["Costume parade & contest", "Make your own mask", "Families welcome"],
     when: {
       label: "When",
       headline: "Sunday, February 7",
@@ -175,6 +175,10 @@ export const pages = {
         a: "Comfortable clothes. A mask is part of the custom; a full costume is optional.",
       },
       {
+        q: "Can we bring the kids?",
+        a: "Yes. Families are welcome, and all ages can join in.",
+      },
+      {
         q: "How do tickets and RSVP work?",
         a: "Admission details are coming soon. Food and drinks, including alcohol, are for sale at the event. RSVP and table reservations open soon; questions go to info@uzgavenes.com.",
       },
@@ -247,7 +251,7 @@ export const pages = {
     tagline:
       "Paskutinė puota prieš gavėnią. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
     eyebrow: "Vasario 7 d., sekmadienis · Lietuvių klubas",
-    promises: ["Kaukių eisena ir konkursas", "Pasidaryk kaukę", "Visiems"],
+    promises: ["Kaukių eisena ir konkursas", "Pasidaryk kaukę", "Laukiamos šeimos"],
     when: {
       label: "Kada",
       headline: "Vasario 7 d., sekmadienis",
@@ -406,6 +410,10 @@ export const pages = {
       {
         q: "Kuo rengtis?",
         a: "Patogiais drabužiais. Kaukė priklauso papročiui; visas kostiumas nebūtinas.",
+      },
+      {
+        q: "Ar galima ateiti su vaikais?",
+        a: "Taip. Šeimos laukiamos, dalyvauti gali visi.",
       },
       {
         q: "Kaip veikia bilietai ir registracija?",
