@@ -252,9 +252,11 @@ function Visit({ onRsvp }) {
             <p>
               {page.ui.email} <span className="mono">{page.contact.email}</span>
             </p>
-            <p>
-              {page.ui.phone} <span className="mono">{page.contact.phone}</span>
-            </p>
+            {page.contact.phone ? (
+              <p>
+                {page.ui.phone} <span className="mono">{page.contact.phone}</span>
+              </p>
+            ) : null}
             <button className="btn btn-solid" type="button" onClick={onRsvp}>
               {page.ui.holdTable}
             </button>
@@ -296,11 +298,13 @@ function Footer() {
           {page.parish}
         </p>
         <p className="footer-byline">{page.organizers}</p>
-        <p className="footer-note">
-          {beforeCode}
-          <code>src/event.js</code>
-          {afterCode}
-        </p>
+        {page.footerNote ? (
+          <p className="footer-note">
+            {beforeCode}
+            <code>src/event.js</code>
+            {afterCode}
+          </p>
+        ) : null}
       </div>
     </footer>
   );
@@ -357,32 +361,10 @@ function RsvpDialog({ onClose }) {
           ×
         </button>
         <h2 id={titleId}>{page.ui.holdTitle}</h2>
-        {sent ? (
-          <Thanks name={sent} />
-        ) : (
-          <form onSubmit={onSubmit}>
-            <p className="modal-note">{page.ui.modalNote}</p>
-            <label>
-              {page.ui.name}
-              <input ref={nameRef} name="name" required autoComplete="name" />
-            </label>
-            <label>
-              {page.ui.emailLabel}
-              <input name="email" type="email" required autoComplete="email" />
-            </label>
-            <label>
-              {page.ui.people}
-              <input name="people" type="number" min="1" max="40" defaultValue="2" required />
-            </label>
-            <label>
-              {page.ui.notes}
-              <textarea name="notes" rows="3" />
-            </label>
-            <button className="btn btn-solid btn-wide" type="submit">
-              {page.ui.send}
-            </button>
-          </form>
-        )}
+        <p className="modal-note">{page.ui.modalNote}</p>
+        <a className="btn btn-solid btn-wide" href={`mailto:${page.contact.email}`}>
+          {page.contact.email}
+        </a>
       </div>
     </div>
   );
