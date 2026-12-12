@@ -3,7 +3,7 @@ export const pages = {
     htmlLang: "en",
     documentTitle: "Lithuanian Mardi Gras · Sunday, February 7 · Lithuanian Club",
     description:
-      "Lithuanian Mardi Gras at the Lithuanian Club — Sunday, February 7, after church. Pancakes, masks, and a short play where spring beats winter.",
+      "Lithuanian Mardi Gras at the Lithuanian Club — Sunday, February 7, doors open at 12 PM. Pancakes, masks, and a short play where spring beats winter.",
     otherLang: "lt",
     otherLangLabel: "Lietuviškai",
     brand: "Lithuanian Mardi Gras",
@@ -15,11 +15,11 @@ export const pages = {
     tagline:
       "The last feast before Lent. Pancakes, masks, and a short play where spring beats winter.",
     eyebrow: "Sunday, February 7 · Lithuanian Club",
-    promises: ["Food and drinks for sale", "Masks at the door", "All ages"],
+    promises: ["Costume parade & contest", "Make your own mask", "All ages"],
     when: {
       label: "When",
       headline: "Sunday, February 7",
-      detail: "2027, after church, into the evening",
+      detail: "2027 · doors open at 12 PM",
     },
     where: {
       label: "Where",
@@ -32,10 +32,10 @@ export const pages = {
       detail: "Food and drinks, including alcohol, are for sale.",
     },
     contact: {
-      email: "jackie@saintcasimirparish.org",
-      phone: "(216) 481-3157",
+      email: "info@uzgavenes.com",
+      phone: "",
     },
-    maskCaption: "A mask is part of the custom. Spare ones are at the door.",
+    maskCaption: "A mask is part of the custom. Bring one, or make one at the mask table.",
     aboutTitle: "What is Užgavėnės?",
     about: [
       "Lithuania’s farewell to winter, held on the eve of Lent — kin to Mardi Gras and Shrove Tuesday. People wear masks, eat pancakes (blynai), and see winter out so spring can begin.",
@@ -49,18 +49,37 @@ export const pages = {
       "Lithuanian families, neighbors, and first-time guests sit at the same tables.",
     ],
     scheduleTitle: "The afternoon",
-    scheduleNote: "Doors open after church. Later times are still being set.",
+    scheduleNote: "Doors open at 12 PM. Other times are still being set.",
     schedule: [
       {
-        time: "After church",
-        title: "Doors open",
-        detail: "Spare masks if you did not bring one.",
+        time: "12:00 PM",
+        title: "Doors open & mask making",
+        detail:
+          "Make a mask at the craft table, or come already dressed. Blynai start on the griddle.",
       },
       {
         time: "Time TBA",
-        title: "Mask parade",
+        title: "Chasing winter out",
         detail:
-          "A short procession through the hall. Traditional figures — witches, goats, devils — and whatever you brought from home.",
+          "Masked characters burst in with drums, bells and noise. A short welcome explains Užgavėnės for first-timers.",
+      },
+      {
+        time: "Time TBA",
+        title: "Costume parade",
+        detail:
+          "Musicians lead a masked procession through the hall: devils, witches, goats, bears, cranes, a mock wedding party, and whatever you brought from home.",
+      },
+      {
+        time: "Time TBA",
+        title: "Pancake feast",
+        detail:
+          "Blynai with jam, sour cream, and savory toppings. Tradition says to eat well today.",
+      },
+      {
+        time: "Time TBA",
+        title: "Costume contest",
+        detail:
+          "Prizes for best traditional mask, scariest, best kids’ costume, and best group or family.",
       },
       {
         time: "Time TBA",
@@ -70,19 +89,9 @@ export const pages = {
       },
       {
         time: "Time TBA",
-        title: "Pancake supper",
-        detail: "Blynai with jam, sour cream, and savory toppings. Seconds are expected.",
-      },
-      {
-        time: "Time TBA",
-        title: "Morė send-off",
+        title: "Morė send-off at dusk",
         detail:
-          "Winter’s effigy is sent off. An outdoor fire only if the club’s rules and the weather allow — otherwise a contained indoor ritual.",
-      },
-      {
-        time: "Time TBA",
-        title: "Songs and close",
-        detail: "A few folk songs, coffee, and an orderly end to the evening.",
+          "Winter’s effigy is sent off to close the day. An outdoor fire only if the club’s rules and the weather allow — otherwise a contained indoor ritual.",
       },
     ],
     foodTitle: "The table",
@@ -141,7 +150,7 @@ export const pages = {
     ],
     visitTitle: "The hall",
     visitIntro:
-      "Sunday, February 7, after church, at the Lithuanian Club, 877 E. 185th St in Cleveland.",
+      "Sunday, February 7, doors open at 12 PM, at the Lithuanian Club, 877 E. 185th St in Cleveland.",
     visit: [
       {
         title: "Address",
@@ -160,7 +169,7 @@ export const pages = {
     faq: [
       {
         q: "Do I need to bring a mask?",
-        a: "No. Spare masks are at the door. A homemade one is welcome.",
+        a: "No. You can make one at the mask table, and a homemade one is welcome.",
       },
       {
         q: "Is this a religious service?",
@@ -176,7 +185,7 @@ export const pages = {
       },
       {
         q: "How do tickets and RSVP work?",
-        a: "Admission details are coming soon. Food and drinks, including alcohol, are for sale at the event. The form on this page does not send and does not take payment.",
+        a: "Admission details are coming soon. Food and drinks, including alcohol, are for sale at the event. RSVP and table reservations open soon; questions go to info@uzgavenes.com.",
       },
       {
         q: "Will Morė be burned?",
@@ -184,8 +193,7 @@ export const pages = {
       },
     ],
     footerJoiner: " at ",
-    footerNote:
-      "Clock times past “after church” are still placeholders — edit src/event.js when you know them. Tradition notes follow public descriptions of Užgavėnės (masks, Lašininis and Kanapinis, Morė, pancakes).",
+    footerNote: "",
     photos: {
       hallAlt: "Two people in carved wooden goat and witch masks, with a pancake supper behind them.",
       posterAlt:
@@ -220,11 +228,11 @@ export const pages = {
       phone: "Parish office phone",
       holdTable: "Hold a table",
       close: "Close",
-      holdTitle: "Hold a table",
+      holdTitle: "RSVP & tables",
       thanks:
         "Thanks, {name}. This form does not send yet. Email {email} or call the parish office at {phone}.",
       modalNote:
-        "This form does not send and does not take payment. Food and drinks are paid at the event.",
+        "RSVP and table reservations open soon. Questions? Email us:",
       name: "Name",
       emailLabel: "Email",
       people: "How many people",
@@ -236,7 +244,7 @@ export const pages = {
     htmlLang: "lt",
     documentTitle: "Užgavėnės · vasario 7 d., sekmadienis · Lietuvių klubas",
     description:
-      "Užgavėnės Lietuvių klube — vasario 7 d., sekmadienį, po Mišių. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
+      "Užgavėnės Lietuvių klube — vasario 7 d., sekmadienį, durys atsidaro 12 val. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
     otherLang: "en",
     otherLangLabel: "English",
     brand: "Užgavėnės",
@@ -248,11 +256,11 @@ export const pages = {
     tagline:
       "Paskutinė puota prieš gavėnią. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
     eyebrow: "Vasario 7 d., sekmadienis · Lietuvių klubas",
-    promises: ["Maistas ir gėrimai", "Kaukės prie durų", "Visiems"],
+    promises: ["Kaukių eisena ir konkursas", "Pasidaryk kaukę", "Visiems"],
     when: {
       label: "Kada",
       headline: "Vasario 7 d., sekmadienis",
-      detail: "2027 m., po Mišių, iki vakaro",
+      detail: "2027 m. · durys atsidaro 12 val.",
     },
     where: {
       label: "Kur",
@@ -265,10 +273,10 @@ export const pages = {
       detail: "Maistas ir gėrimai, taip pat alkoholiniai, parduodami.",
     },
     contact: {
-      email: "jackie@saintcasimirparish.org",
-      phone: "(216) 481-3157",
+      email: "info@uzgavenes.com",
+      phone: "",
     },
-    maskCaption: "Kaukė priklauso papročiui. Atsarginių yra prie durų.",
+    maskCaption: "Kaukė priklauso papročiui. Atsineškite savo arba pasidarykite prie kaukių stalo.",
     aboutTitle: "Kas yra Užgavėnės?",
     about: [
       "Lietuviškas žiemos išlydėjimas gavėnios išvakarėse — artimas Mardi Gras ir Shrove Tuesday. Žmonės dėvi kaukes, valgo blynus ir išlydi žiemą, kad galėtų prasidėti pavasaris.",
@@ -282,39 +290,49 @@ export const pages = {
       "Prie tų pačių stalų sėdi lietuvių šeimos, kaimynai ir svečiai pirmą kartą.",
     ],
     scheduleTitle: "Popietė",
-    scheduleNote: "Durys atsidaro po Mišių. Vėlesni laikai dar derinami.",
+    scheduleNote: "Durys atsidaro 12 val. Kiti laikai dar derinami.",
     schedule: [
       {
-        time: "Po Mišių",
-        title: "Durys atsidaro",
-        detail: "Atsarginės kaukės, jei savos neatnešėte.",
+        time: "12.00 val.",
+        title: "Durys atsidaro, kaukių dirbtuvės",
+        detail:
+          "Pasidarykite kaukę prie kaukių stalo arba ateikite jau persirengę. Kepami pirmieji blynai.",
       },
       {
         time: "Laikas bus",
-        title: "Kaukių eisena",
+        title: "Žiemos vijimas",
         detail:
-          "Trumpa eisena per salę. Įprastos figūros — raganos, ožiai, velniai — ir tai, ką atsinešėte iš namų.",
+          "Persirengėliai įsiveržia su būgnais, varpeliais ir triukšmu. Trumpai paaiškiname, kas yra Užgavėnės.",
+      },
+      {
+        time: "Laikas bus",
+        title: "Persirengėlių eisena",
+        detail:
+          "Muzikantai veda kaukėtų eiseną per salę: velniai, raganos, ožiai, meškos, gervės, vestuvininkai ir visi, ką atsinešėte iš namų.",
+      },
+      {
+        time: "Laikas bus",
+        title: "Blynų puota",
+        detail:
+          "Blynai su uogiene, grietine ir sūriais priedais. Pagal paprotį šiandien valgoma sočiai.",
+      },
+      {
+        time: "Laikas bus",
+        title: "Kaukių konkursas",
+        detail:
+          "Prizai už geriausią tradicinę kaukę, baisiausią, geriausią vaiko kostiumą ir geriausią grupę ar šeimą.",
       },
       {
         time: "Laikas bus",
         title: "Žiema prieš pavasarį",
-        detail: "Lašininis imasi Kanapinio. Vaidinimas sustatytas, ir pavasaris turi laimėti.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Blynų vakarienė",
-        detail: "Blynai su uogiene, grietine ir sūriais priedais. Antros porcijos tikėtinos.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Morės išlydėjimas",
         detail:
-          "Išlydima žiemos iškamša. Lauko ugnis tik jei leidžia klubo taisyklės ir oras — kitaip apeiga vyksta viduje.",
+          "Lašininis imasi Kanapinio. Vaidinimas sustatytas, ir pavasaris turi laimėti.",
       },
       {
         time: "Laikas bus",
-        title: "Dainos ir pabaiga",
-        detail: "Kelios liaudies dainos, kava ir rami vakaro pabaiga.",
+        title: "Morės išlydėjimas sutemus",
+        detail:
+          "Išlydima žiemos iškamša, ir diena baigiasi. Lauko ugnis tik jei leidžia klubo taisyklės ir oras — kitaip apeiga vyksta viduje.",
       },
     ],
     foodTitle: "Stalas",
@@ -373,7 +391,7 @@ export const pages = {
     ],
     visitTitle: "Salė",
     visitIntro:
-      "Vasario 7 d., sekmadienį, po Mišių, Lietuvių klube, 877 E. 185th St, Klyvlende.",
+      "Vasario 7 d., sekmadienį, durys atsidaro 12 val., Lietuvių klube, 877 E. 185th St, Klyvlende.",
     visit: [
       {
         title: "Adresas",
@@ -393,7 +411,7 @@ export const pages = {
     faq: [
       {
         q: "Ar reikia atsinešti kaukę?",
-        a: "Ne. Atsarginių yra prie durų. Naminė kaukė laukiama.",
+        a: "Ne. Kaukę galite pasidaryti prie kaukių stalo, laukiama ir namie pagaminta.",
       },
       {
         q: "Ar tai pamaldos?",
@@ -409,7 +427,7 @@ export const pages = {
       },
       {
         q: "Kaip veikia bilietai ir registracija?",
-        a: "Informacija apie įėjimą netrukus. Maistas ir gėrimai, taip pat alkoholiniai, parduodami renginyje. Šio puslapio forma nieko nesiunčia ir pinigų neima.",
+        a: "Informacija apie įėjimą netrukus. Maistas ir gėrimai, taip pat alkoholiniai, parduodami renginyje. Registracija ir stalų rezervacija netrukus; klausimus siųskite info@uzgavenes.com.",
       },
       {
         q: "Ar Morė bus deginama?",
@@ -417,8 +435,7 @@ export const pages = {
       },
     ],
     footerJoiner: " · ",
-    footerNote:
-      "Laikai po „po Mišių“ dar juodraštiniai — juos įrašykite src/event.js, kai žinosite. Papročio pastabos seka viešus Užgavėnių aprašymus (kaukės, Lašininis ir Kanapinis, Morė, blynai).",
+    footerNote: "",
     photos: {
       hallAlt: "Du žmonės su drožtinėmis ožio ir raganos kaukėmis, už jų — blynų vakarienė.",
       posterAlt:
@@ -453,11 +470,11 @@ export const pages = {
       phone: "Parapijos raštinės telefonas",
       holdTable: "Užlaikyti stalą",
       close: "Uždaryti",
-      holdTitle: "Užlaikyti stalą",
+      holdTitle: "Registracija ir stalai",
       thanks:
         "Ačiū, {name}. Ši forma dar nieko nesiunčia. Rašykite {email} arba skambinkite į parapijos raštinę {phone}.",
       modalNote:
-        "Ši forma nieko nesiunčia ir pinigų neima. Už maistą ir gėrimus mokama renginyje.",
+        "Registracija ir stalų rezervacija netrukus. Klausimai? Rašykite:",
       name: "Vardas",
       emailLabel: "El. paštas",
       people: "Kiek žmonių",
