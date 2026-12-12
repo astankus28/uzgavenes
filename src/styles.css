@@ -626,8 +626,8 @@ textarea {
 
 /* ===== Carnival theme: matches the Užgavėnės poster ===== */
 :root {
-  --night: #1b2848;
-  --night-deep: #131d36;
+  --night: #0a5236;
+  --night-deep: #063826;
   --cream: #f6ecd6;
   --card: #fffaf0;
   --ink: #1a1410;
@@ -783,7 +783,7 @@ h2 {
   display: inline-block;
   margin: 1rem 0 1.1rem;
   padding: 0.35rem 1.3rem;
-  background: var(--flag-green);
+  background: var(--flag-red);
   color: var(--flag-yellow);
   font-family: Rye, Georgia, serif;
   font-style: normal;
