@@ -1,21 +1,21 @@
 export const pages = {
   en: {
     htmlLang: "en",
-    documentTitle: "Lithuanian Mardi Gras · Sunday, February 7 · St. Casimir",
+    documentTitle: "Lithuanian Mardi Gras · Sunday, February 7 · Lithuanian Club",
     description:
-      "Lithuanian Mardi Gras at St. Casimir — Sunday, February 7, after church. Free to walk in. Pancakes, masks, and a short play where spring beats winter.",
+      "Lithuanian Mardi Gras at the Lithuanian Club — Sunday, February 7, after church. Pancakes, masks, and a short play where spring beats winter.",
     otherLang: "lt",
     otherLangLabel: "Lietuviškai",
     brand: "Lithuanian Mardi Gras",
-    parish: "St. Casimir Lithuanian Parish",
+    parish: "the Lithuanian Club, Cleveland",
     organizers:
-      "Hosted at St. Casimir by the parish community, including the Lithuanian school.",
+      "Hosted at the Lithuanian Club by Cleveland’s Lithuanian community.",
     title: "Lithuanian Mardi Gras",
     subtitle: "Užgavėnės",
     tagline:
       "The last feast before Lent. Pancakes, masks, and a short play where spring beats winter.",
-    eyebrow: "Sunday, February 7 · free to walk in",
-    promises: ["Free to come in", "Masks at the door", "All ages"],
+    eyebrow: "Sunday, February 7 · Lithuanian Club",
+    promises: ["Food and drinks for sale", "Masks at the door", "All ages"],
     when: {
       label: "When",
       headline: "Sunday, February 7",
@@ -23,12 +23,12 @@ export const pages = {
     },
     where: {
       label: "Where",
-      headline: "St. Casimir Lithuanian Parish",
-      detail: "18022 Neff Rd, Cleveland, Ohio",
+      headline: "Lithuanian Club",
+      detail: "877 E. 185th St, Cleveland, Ohio",
     },
     cost: {
       label: "Cost",
-      headline: "Free to come in",
+      headline: "Details coming soon",
       detail: "Food and drinks, including alcohol, are for sale.",
     },
     contact: {
@@ -45,8 +45,8 @@ export const pages = {
     why: [
       "Children take part — masks, a short parade, pancakes — and so do their parents. It is one evening, not a kids’ program with adults waiting in the hall.",
       "The custom is explained as it happens, so a first visit is enough.",
-      "Expect a parish supper with a folk story in the middle of it: loud in places, ordinary in others.",
-      "Parish families, neighbors, and first-time guests sit at the same tables.",
+      "Expect a community supper with a folk story in the middle of it: loud in places, ordinary in others.",
+      "Lithuanian families, neighbors, and first-time guests sit at the same tables.",
     ],
     scheduleTitle: "The afternoon",
     scheduleNote: "Doors open after church. Later times are still being set.",
@@ -77,7 +77,7 @@ export const pages = {
         time: "Time TBA",
         title: "Morė send-off",
         detail:
-          "Winter’s effigy is sent off. An outdoor fire only if parish rules and the weather allow — otherwise a contained indoor ritual.",
+          "Winter’s effigy is sent off. An outdoor fire only if the club’s rules and the weather allow — otherwise a contained indoor ritual.",
       },
       {
         time: "Time TBA",
@@ -87,7 +87,7 @@ export const pages = {
     ],
     foodTitle: "The table",
     foodIntro:
-      "Admission is free. The afternoon pays for itself at the table and the bar: pancakes and the rest of the food are for sale, and so are drinks, including alcohol.",
+      "The afternoon pays for itself at the table and the bar: pancakes and the rest of the food are for sale, and so are drinks, including alcohol.",
     food: [
       {
         title: "Pancakes (blynai)",
@@ -141,19 +141,19 @@ export const pages = {
     ],
     visitTitle: "The hall",
     visitIntro:
-      "Sunday, February 7, in the parish hall after church, at 18022 Neff Rd in Cleveland.",
+      "Sunday, February 7, after church, at the Lithuanian Club, 877 E. 185th St in Cleveland.",
     visit: [
       {
         title: "Address",
-        detail: "St. Casimir Lithuanian Parish, 18022 Neff Rd, Cleveland, Ohio 44119. Use the hall entrance.",
+        detail: "Lithuanian Club, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Parking",
-        detail: "Park on the parish grounds. Leave the accessible spaces by the door.",
+        detail: "Parking details coming soon. Leave the accessible spaces by the door.",
       },
       {
         title: "Getting here",
-        detail: "The church is on Neff Road in Collinwood. Parish site: saintcasimirparish.org.",
+        detail: "The club is on East 185th Street in Collinwood.",
       },
     ],
     faqTitle: "FAQ",
@@ -164,7 +164,7 @@ export const pages = {
       },
       {
         q: "Is this a religious service?",
-        a: "It is a community Užgavėnės. The Lithuanian school and the other organizations at St. Casimir put it on together. You do not need to belong to any of them, or to the parish.",
+        a: "No. It is a community Užgavėnės, put on by Cleveland’s Lithuanian community. You do not need to be Lithuanian or belong to any organization.",
       },
       {
         q: "What should we wear?",
@@ -176,11 +176,11 @@ export const pages = {
       },
       {
         q: "How do tickets and RSVP work?",
-        a: "Admission is free. Food and drinks, including alcohol, are for sale at the event. The form on this page does not send and does not take payment.",
+        a: "Admission details are coming soon. Food and drinks, including alcohol, are for sale at the event. The form on this page does not send and does not take payment.",
       },
       {
         q: "Will Morė be burned?",
-        a: "Only if parish rules and the weather allow an outdoor fire. Otherwise the send-off stays indoors. Children stay with an adult either way.",
+        a: "Only if the club’s rules and the weather allow an outdoor fire. Otherwise the send-off stays indoors. Children stay with an adult either way.",
       },
     ],
     footerJoiner: " at ",
@@ -222,7 +222,7 @@ export const pages = {
       thanks:
         "Thanks, {name}. This form does not send yet. Email {email} or call the parish office at {phone}.",
       modalNote:
-        "Admission is free. This form does not send and does not take payment. Food and drinks are paid at the event.",
+        "This form does not send and does not take payment. Food and drinks are paid at the event.",
       name: "Name",
       emailLabel: "Email",
       people: "How many people",
@@ -232,21 +232,21 @@ export const pages = {
   },
   lt: {
     htmlLang: "lt",
-    documentTitle: "Užgavėnės · vasario 7 d., sekmadienis · Šv. Kazimieras",
+    documentTitle: "Užgavėnės · vasario 7 d., sekmadienis · Lietuvių klubas",
     description:
-      "Užgavėnės Šv. Kazimiero parapijoje — vasario 7 d., sekmadienį, po Mišių. Įėjimas laisvas. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
+      "Užgavėnės Lietuvių klube — vasario 7 d., sekmadienį, po Mišių. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
     otherLang: "en",
     otherLangLabel: "English",
     brand: "Užgavėnės",
-    parish: "Šv. Kazimiero lietuvių parapija",
+    parish: "Lietuvių klubas, Klyvlendas",
     organizers:
-      "Rengia Šv. Kazimiero parapijos bendruomenė, kartu su lituanistine mokykla.",
+      "Rengia Klyvlendo lietuvių bendruomenė Lietuvių klube.",
     title: "Užgavėnės",
     subtitle: "Paskutinė šventė prieš gavėnią",
     tagline:
       "Paskutinė puota prieš gavėnią. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
-    eyebrow: "Vasario 7 d., sekmadienis · įėjimas laisvas",
-    promises: ["Įėjimas laisvas", "Kaukės prie durų", "Visiems"],
+    eyebrow: "Vasario 7 d., sekmadienis · Lietuvių klubas",
+    promises: ["Maistas ir gėrimai", "Kaukės prie durų", "Visiems"],
     when: {
       label: "Kada",
       headline: "Vasario 7 d., sekmadienis",
@@ -254,12 +254,12 @@ export const pages = {
     },
     where: {
       label: "Kur",
-      headline: "Šv. Kazimiero lietuvių parapija",
-      detail: "18022 Neff Rd, Cleveland, Ohio",
+      headline: "Lietuvių klubas",
+      detail: "877 E. 185th St, Cleveland, Ohio",
     },
     cost: {
       label: "Kaina",
-      headline: "Įėjimas laisvas",
+      headline: "Informacija netrukus",
       detail: "Maistas ir gėrimai, taip pat alkoholiniai, parduodami.",
     },
     contact: {
@@ -276,8 +276,8 @@ export const pages = {
     why: [
       "Dalyvauja vaikai — kaukės, trumpa eisena, blynai — ir jų tėvai. Tai vienas vakaras, ne vaikų programa, kol suaugusieji laukia salėje.",
       "Paprotys paaiškinamas jam vykstant, tad užtenka ateiti pirmą kartą.",
-      "Tai parapijos vakarienė su liaudies istorija viduryje: vietomis triukšminga, vietomis visai paprasta.",
-      "Prie tų pačių stalų sėdi parapijos šeimos, kaimynai ir svečiai pirmą kartą.",
+      "Tai bendruomenės vakarienė su liaudies istorija viduryje: vietomis triukšminga, vietomis visai paprasta.",
+      "Prie tų pačių stalų sėdi lietuvių šeimos, kaimynai ir svečiai pirmą kartą.",
     ],
     scheduleTitle: "Popietė",
     scheduleNote: "Durys atsidaro po Mišių. Vėlesni laikai dar derinami.",
@@ -307,7 +307,7 @@ export const pages = {
         time: "Laikas bus",
         title: "Morės išlydėjimas",
         detail:
-          "Išlydima žiemos iškamša. Lauko ugnis tik jei leidžia parapijos taisyklės ir oras — kitaip apeiga vyksta viduje.",
+          "Išlydima žiemos iškamša. Lauko ugnis tik jei leidžia klubo taisyklės ir oras — kitaip apeiga vyksta viduje.",
       },
       {
         time: "Laikas bus",
@@ -317,7 +317,7 @@ export const pages = {
     ],
     foodTitle: "Stalas",
     foodIntro:
-      "Įėjimas laisvas. Popietė išsilaiko iš stalo ir baro: blynai ir kitas maistas parduodami, taip pat gėrimai, ir alkoholiniai.",
+      "Popietė išsilaiko iš stalo ir baro: blynai ir kitas maistas parduodami, taip pat gėrimai, ir alkoholiniai.",
     food: [
       {
         title: "Blynai",
@@ -371,20 +371,20 @@ export const pages = {
     ],
     visitTitle: "Salė",
     visitIntro:
-      "Vasario 7 d., sekmadienį, parapijos salėje po Mišių, 18022 Neff Rd, Klyvlende.",
+      "Vasario 7 d., sekmadienį, po Mišių, Lietuvių klube, 877 E. 185th St, Klyvlende.",
     visit: [
       {
         title: "Adresas",
         detail:
-          "Šv. Kazimiero lietuvių parapija, 18022 Neff Rd, Cleveland, Ohio 44119. Eikite pro salės įėjimą.",
+          "Lietuvių klubas, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Stovėjimas",
-        detail: "Statykite parapijos kieme. Palikite neįgaliųjų vietas prie durų.",
+        detail: "Informacija apie parkavimą netrukus. Palikite neįgaliųjų vietas prie durų.",
       },
       {
         title: "Kaip atvykti",
-        detail: "Bažnyčia yra Neff Road, Collinwood. Parapijos svetainė: saintcasimirparish.org.",
+        detail: "Klubas yra East 185th Street, Collinwood.",
       },
     ],
     faqTitle: "Klausimai",
@@ -395,7 +395,7 @@ export const pages = {
       },
       {
         q: "Ar tai pamaldos?",
-        a: "Tai bendruomenės Užgavėnės. Jas kartu rengia lituanistinė mokykla ir kitos Šv. Kazimiero organizacijos. Nebūtina priklausyti nė vienai jų ir nebūtina priklausyti parapijai.",
+        a: "Ne. Tai bendruomenės Užgavėnės, kurias rengia Klyvlendo lietuvių bendruomenė. Nebūtina būti lietuviu ar priklausyti kokiai nors organizacijai.",
       },
       {
         q: "Kuo rengtis?",
@@ -407,11 +407,11 @@ export const pages = {
       },
       {
         q: "Kaip veikia bilietai ir registracija?",
-        a: "Įėjimas laisvas. Maistas ir gėrimai, taip pat alkoholiniai, parduodami renginyje. Šio puslapio forma nieko nesiunčia ir pinigų neima.",
+        a: "Informacija apie įėjimą netrukus. Maistas ir gėrimai, taip pat alkoholiniai, parduodami renginyje. Šio puslapio forma nieko nesiunčia ir pinigų neima.",
       },
       {
         q: "Ar Morė bus deginama?",
-        a: "Tik jei parapijos taisyklės ir oras leidžia lauko ugnį. Kitaip išlydėjimas lieka viduje. Vaikai abiem atvejais lieka su suaugusiuoju.",
+        a: "Tik jei klubo taisyklės ir oras leidžia lauko ugnį. Kitaip išlydėjimas lieka viduje. Vaikai abiem atvejais lieka su suaugusiuoju.",
       },
     ],
     footerJoiner: " · ",
@@ -453,7 +453,7 @@ export const pages = {
       thanks:
         "Ačiū, {name}. Ši forma dar nieko nesiunčia. Rašykite {email} arba skambinkite į parapijos raštinę {phone}.",
       modalNote:
-        "Įėjimas laisvas. Ši forma nieko nesiunčia ir pinigų neima. Už maistą ir gėrimus mokama renginyje.",
+        "Ši forma nieko nesiunčia ir pinigų neima. Už maistą ir gėrimus mokama renginyje.",
       name: "Vardas",
       emailLabel: "El. paštas",
       people: "Kiek žmonių",
