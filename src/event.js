@@ -112,6 +112,19 @@ export const pages = {
         detail: "Drinks for sale, including alcohol for guests 21 and over.",
       },
     ],
+    foodTradTitle: "The traditional table",
+    foodTradIntro:
+      "Old custom said to eat 12 times on Užgavėnės (some villages said 9 or 7) so you’d never go hungry in the year ahead, and to feed every visitor who came through the door.",
+    foodTrad: [
+      { title: "Šiupinys", detail: "The oldest Užgavėnės dish: peas, beans, or barley stewed with a pig’s head, feet, and tail. Whoever found the tail would be the first to marry." },
+      { title: "Blynai", detail: "Flour or grated-potato pancakes. Over time they took over from šiupinys as the main dish." },
+      { title: "Spurgos", detail: "Doughnuts fried in lard, called pampuškos in some regions." },
+      { title: "Šaltiena", detail: "Meat jelly from the pig’s ears, feet, and head saved from the Christmas butchering." },
+      { title: "Kopūstai", detail: "Rich sauerkraut cooked with sausage or meat, eaten at breakfast and in the afternoon." },
+      { title: "Lakštiniai", detail: "Noodles or porridge cooked in milk: the very last meal before midnight." },
+      { title: "Miežinis alus", detail: "Homebrewed barley beer, started right after Christmas and poured for every guest." },
+    ],
+    foodTradSource: "Source: Juozas Kudirka, Užgavėnės (Vilnius, 1992).",
     costumesTitle: "What to wear",
     costumesIntro:
       "Pick a character from the old Lithuanian tradition, or invent your own. Masks are the main thing; you can also make one at the mask table.",
@@ -340,6 +353,19 @@ export const pages = {
         detail: "Parduodami gėrimai, taip pat alkoholiniai nuo 21 metų.",
       },
     ],
+    foodTradTitle: "Tradicinis Užgavėnių stalas",
+    foodTradIntro:
+      "Pagal seną paprotį per Užgavėnes reikėjo valgyti 12 kartų (kai kur — 9 ar 7), kad visus metus būtų sotu, ir pavaišinti kiekvieną užėjusį.",
+    foodTrad: [
+      { title: "Šiupinys", detail: "Seniausias Užgavėnių valgis: žirniai, pupos ar kruopos su kiaulės galva, kojomis ir uodega. Kas rasdavo uodegą, tas pirmas vesdavo." },
+      { title: "Blynai", detail: "Miltiniai arba tarkuotų bulvių. Ilgainiui jie pakeitė šiupinį." },
+      { title: "Spurgos", detail: "Taukuose virtos bandelės, kai kur vadintos pampuškomis." },
+      { title: "Šaltiena", detail: "Iš kiaulės ausų, kojų ir galvos, paliktų nuo kalėdinių skerstuvių." },
+      { title: "Kopūstai", detail: "Riebūs, virti su dešra ar mėsa, valgomi pusryčiams ir pavakariams." },
+      { title: "Lakštiniai", detail: "Lakštiniai arba kruopos su pienu — paskutinis valgis prieš vidurnaktį." },
+      { title: "Miežinis alus", detail: "Raugtas iš anksto, dažnai tuoj po Kalėdų, ir pilamas kiekvienam svečiui." },
+    ],
+    foodTradSource: "Šaltinis: Juozas Kudirka, „Užgavėnės“ (Vilnius, 1992).",
     costumesTitle: "Kuo persirengti",
     costumesIntro:
       "Išsirinkite tradicinį lietuvišką personažą arba sugalvokite savo. Svarbiausia — kaukė; ją galite pasidaryti ir prie kaukių stalo.",

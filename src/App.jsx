@@ -208,6 +208,19 @@ function Food() {
               </article>
             ))}
           </div>
+          <div className="trad-table">
+            <h3>{page.foodTradTitle}</h3>
+            <p>{page.foodTradIntro}</p>
+            <dl>
+              {page.foodTrad.map((dish) => (
+                <div key={dish.title}>
+                  <dt>{dish.title}</dt>
+                  <dd>{dish.detail}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="trad-source">{page.foodTradSource}</p>
+          </div>
         </div>
         <figure className="match-photo section-photo">
           <img src={`${import.meta.env.BASE_URL}blynai.jpg`} alt={page.photos.pancakesAlt} />
