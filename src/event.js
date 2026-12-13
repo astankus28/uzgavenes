@@ -43,8 +43,8 @@ export const pages = {
     ],
     whyTitle: "If this is your first time",
     why: [
-      "The custom is explained as it happens, so a first visit is enough.",
-      "Expect a community supper with a folk story in the middle of it: loud in places, ordinary in others.",
+      "Everything is explained as it happens, so you don't need to know the customs.",
+      "Come in costume, or make a mask when you get there.",
       "Lithuanian families, neighbors, and first-time guests sit at the same tables.",
     ],
     scheduleTitle: "The afternoon",
@@ -93,55 +93,28 @@ export const pages = {
           "Winter’s effigy is sent off to close the day. An outdoor fire only if the club’s rules and the weather allow — otherwise a contained indoor ritual.",
       },
     ],
-    foodTitle: "The table",
-    foodIntro:
-      "The afternoon pays for itself at the table and the bar: pancakes and the rest of the food are for sale, and so are drinks, including alcohol.",
+    foodTitle: "Food and drinks",
+    foodIntro: "Food and drinks are for sale at the club. Menu coming soon.",
     food: [
       {
         title: "Pancakes (blynai)",
-        detail: "The center of the meal. Stacks for the table, not a dessert course.",
+        detail: "The heart of Užgavėnės. Eat as many as you can before Lent.",
       },
       {
-        title: "Jam and sour cream",
-        detail: "The usual sweet plate. Both belong on the pancake.",
-      },
-      {
-        title: "Savory extras",
-        detail: "TBA — often bacon, cheese, or mushrooms.",
-      },
-      {
-        title: "Coffee, tea, cocoa",
-        detail: "Hot drinks for sale with the meal. Labels TBA.",
+        title: "Toppings",
+        detail: "Jam and sour cream, plus savory options.",
       },
       {
         title: "The bar",
-        detail: "Alcohol is for sale to guests 21 and over.",
-      },
-      {
-        title: "Allergens",
-        detail: "Wheat and dairy are likely. Ask at the kitchen table if you need another plate.",
+        detail: "Drinks for sale, including alcohol for guests 21 and over.",
       },
     ],
-    activitiesTitle: "While you are here",
-    activitiesIntro: "None of this is required. The meal and the story are the afternoon.",
-    activities: [
-      {
-        title: "Make a mask",
-        detail:
-          "Paper, paint, and glue, set out early so it can dry.",
-      },
-      {
-        title: "What people wear",
-        detail: "Devils, witches, goats, and Giltinė, the figure of death, are traditional. A plain mask is enough.",
-      },
-      {
-        title: "The match",
-        detail: "Winter against spring, played in the hall so everyone can follow it.",
-      },
-      {
-        title: "A portrait",
-        detail: "A spot beside Morė, before the send-off, if you want a picture.",
-      },
+    costumesTitle: "What to wear",
+    costumesIntro:
+      "Pick a character from the old Lithuanian tradition, or invent your own. Masks are the main thing; you can also make one at the mask table.",
+    costumePageAlt: [
+      "Costume guide, page 1: devil, witch, goat, bear, crane, horse, death, Lašininis and Kanapinis, each with a short description of the costume.",
+      "Costume guide, page 2: old couple, wolf, carnival doctor, mock bride and groom, beggar, stork, folk musician, and your own folk creation.",
     ],
     visitTitle: "The hall",
     visitIntro:
@@ -153,7 +126,7 @@ export const pages = {
       },
       {
         title: "Parking",
-        detail: "Parking details coming soon. Leave the accessible spaces by the door.",
+        detail: "Parking details coming soon.",
       },
       {
         title: "Getting here",
@@ -167,12 +140,12 @@ export const pages = {
         a: "No. You can make one at the mask table, and a homemade one is welcome.",
       },
       {
-        q: "Is this a religious service?",
-        a: "No. It is a community Užgavėnės, put on by Cleveland’s Lithuanian community. You do not need to be Lithuanian or belong to any organization.",
+        q: "Do I need to be Lithuanian?",
+        a: "No. Everyone is welcome.",
       },
       {
         q: "What should we wear?",
-        a: "Comfortable clothes. A mask is part of the custom; a full costume is optional.",
+        a: "A costume or mask if you like. See What to wear for ideas.",
       },
       {
         q: "Can we bring the kids?",
@@ -210,6 +183,7 @@ export const pages = {
       navLabel: "Page",
       nav: [
         { href: "#what", label: "What" },
+        { href: "#costumes", label: "What to wear" },
         { href: "#schedule", label: "Schedule" },
         { href: "#food", label: "Food" },
         { href: "#visit", label: "Visit" },
@@ -279,8 +253,8 @@ export const pages = {
     ],
     whyTitle: "Jei esate pirmą kartą",
     why: [
-      "Paprotys paaiškinamas jam vykstant, tad užtenka ateiti pirmą kartą.",
-      "Tai bendruomenės vakarienė su liaudies istorija viduryje: vietomis triukšminga, vietomis visai paprasta.",
+      "Viskas paaiškinama vietoje, tad papročių žinoti nereikia.",
+      "Ateikite persirengę arba pasidarykite kaukę vietoje.",
       "Prie tų pačių stalų sėdi lietuvių šeimos, kaimynai ir svečiai pirmą kartą.",
     ],
     scheduleTitle: "Popietė",
@@ -329,55 +303,28 @@ export const pages = {
           "Išlydima žiemos iškamša, ir diena baigiasi. Lauko ugnis tik jei leidžia klubo taisyklės ir oras — kitaip apeiga vyksta viduje.",
       },
     ],
-    foodTitle: "Stalas",
-    foodIntro:
-      "Popietė išsilaiko iš stalo ir baro: blynai ir kitas maistas parduodami, taip pat gėrimai, ir alkoholiniai.",
+    foodTitle: "Maistas ir gėrimai",
+    foodIntro: "Maistas ir gėrimai parduodami klube. Meniu netrukus.",
     food: [
       {
         title: "Blynai",
-        detail: "Valgio vidurys. Šūsnis ant stalo, ne desertas pabaigoje.",
+        detail: "Užgavėnių širdis. Valgykite, kiek telpa, prieš gavėnią.",
       },
       {
-        title: "Uogienė ir grietinė",
-        detail: "Įprasta saldi lėkštė. Abi dedamos ant blyno.",
-      },
-      {
-        title: "Sūrūs priedai",
-        detail: "Bus patikslinta — dažnai lašiniai, sūris ar grybai.",
-      },
-      {
-        title: "Kava, arbata, kakava",
-        detail: "Karšti gėrimai parduodami su valgiu. Pavadinimai bus patikslinti.",
+        title: "Priedai",
+        detail: "Uogienė ir grietinė, taip pat sūrūs priedai.",
       },
       {
         title: "Baras",
-        detail: "Alkoholiniai gėrimai parduodami nuo 21 metų.",
-      },
-      {
-        title: "Alergenai",
-        detail: "Tikėtini kviečiai ir pienas. Jei reikia kitokios lėkštės, klauskite prie virtuvės stalo.",
+        detail: "Parduodami gėrimai, taip pat alkoholiniai nuo 21 metų.",
       },
     ],
-    activitiesTitle: "Kol esate čia",
-    activitiesIntro: "Nieko iš to nereikia. Popietės pagrindas — valgis ir istorija.",
-    activities: [
-      {
-        title: "Pasidarykite kaukę",
-        detail:
-          "Popierius, dažai ir klijai išdėliojami anksti, kad spėtų išdžiūti.",
-      },
-      {
-        title: "Kuo rengiamasi",
-        detail: "Įprasti velniai, raganos, ožiai ir Giltinė — mirties figūra. Užtenka paprastos kaukės.",
-      },
-      {
-        title: "Dvikova",
-        detail: "Žiema prieš pavasarį, suvaidinta salėje, kad visi suspėtų sekti.",
-      },
-      {
-        title: "Nuotrauka",
-        detail: "Vieta prie Morės, prieš išlydėjimą, jei norite nuotraukos.",
-      },
+    costumesTitle: "Kuo persirengti",
+    costumesIntro:
+      "Išsirinkite tradicinį lietuvišką personažą arba sugalvokite savo. Svarbiausia — kaukė; ją galite pasidaryti ir prie kaukių stalo.",
+    costumePageAlt: [
+      "Kostiumų gidas, 1 puslapis: velnias, ragana, ožys, meška, gervė, kumelys, giltinė, Lašininis ir Kanapinis su trumpais aprašymais.",
+      "Kostiumų gidas, 2 puslapis: senis ir boba, vilkas, daktaras, nuotaka ir jaunikis, elgeta, gandras, muzikantas ir jūsų pačių personažas.",
     ],
     visitTitle: "Salė",
     visitIntro:
@@ -390,7 +337,7 @@ export const pages = {
       },
       {
         title: "Stovėjimas",
-        detail: "Informacija apie parkavimą netrukus. Palikite neįgaliųjų vietas prie durų.",
+        detail: "Informacija apie parkavimą netrukus.",
       },
       {
         title: "Kaip atvykti",
@@ -404,12 +351,12 @@ export const pages = {
         a: "Ne. Kaukę galite pasidaryti prie kaukių stalo, laukiama ir namie pagaminta.",
       },
       {
-        q: "Ar tai pamaldos?",
-        a: "Ne. Tai bendruomenės Užgavėnės, kurias rengia Klyvlendo lietuvių bendruomenė. Nebūtina būti lietuviu ar priklausyti kokiai nors organizacijai.",
+        q: "Ar reikia būti lietuviu?",
+        a: "Ne. Laukiami visi.",
       },
       {
         q: "Kuo rengtis?",
-        a: "Patogiais drabužiais. Kaukė priklauso papročiui; visas kostiumas nebūtinas.",
+        a: "Kostiumu ar kauke, jei norite. Idėjų rasite skiltyje „Kuo persirengti“.",
       },
       {
         q: "Ar galima ateiti su vaikais?",
@@ -447,6 +394,7 @@ export const pages = {
       navLabel: "Puslapis",
       nav: [
         { href: "#what", label: "Kas" },
+        { href: "#costumes", label: "Kostiumai" },
         { href: "#schedule", label: "Eiga" },
         { href: "#food", label: "Stalas" },
         { href: "#visit", label: "Salė" },
