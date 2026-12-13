@@ -37,6 +37,7 @@ export default function App() {
         <Costumes />
         <Schedule />
         <Food />
+        <Volunteer />
         <Visit onRsvp={() => setRsvpOpen(true)} />
         <Faq />
       </main>
@@ -231,6 +232,38 @@ function Costumes() {
               <a key={file} href={src} target="_blank" rel="noreferrer">
                 <img src={src} alt={page.costumePageAlt[index]} loading="lazy" />
               </a>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Volunteer() {
+  const page = usePage();
+  return (
+    <section className="band band-volunteer" id="volunteer">
+      <div className="narrow">
+        <h2>{page.volunteerTitle}</h2>
+        <p className="lede">{page.volunteerIntro}</p>
+        <div className="volunteer-grid">
+          {page.volunteerJobs.map((job) => {
+            const subject = encodeURIComponent(`Volunteer: ${job.title}`);
+            const body = encodeURIComponent(
+              `I'd like to help with: ${job.title}\n\nName:\nPhone:\n`,
+            );
+            return (
+              <article className="card volunteer-card" key={job.title}>
+                <h3>{job.title}</h3>
+                <p>{job.detail}</p>
+                <a
+                  className="btn btn-solid"
+                  href={`mailto:${page.contact.email}?subject=${subject}&body=${body}`}
+                >
+                  {page.volunteerButton}
+                </a>
+              </article>
             );
           })}
         </div>
