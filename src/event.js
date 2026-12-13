@@ -157,7 +157,7 @@ export const pages = {
       },
       {
         title: "Parking",
-        detail: "Parking details coming soon.",
+        detail: "The lot is small, but there’s plenty of street parking in the surrounding neighborhood.",
       },
       {
         title: "Getting here",
@@ -399,7 +399,7 @@ export const pages = {
       },
       {
         title: "Stovėjimas",
-        detail: "Informacija apie parkavimą netrukus.",
+        detail: "Aikštelė nedidelė, bet aplinkinėse gatvėse vietos automobiliams pakanka.",
       },
       {
         title: "Kaip atvykti",
