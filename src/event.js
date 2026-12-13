@@ -1,20 +1,20 @@
 export const pages = {
   en: {
     htmlLang: "en",
-    documentTitle: "Lithuanian Mardi Gras · Sunday, February 7 · Lithuanian Club",
+    documentTitle: "Lithuanian Mardi Gras · Sunday, February 7 · Lithuanian Village",
     description:
-      "Lithuanian Mardi Gras at the Lithuanian Club — Sunday, February 7, doors open at 12 PM. Pancakes, masks, and a short play where spring beats winter.",
+      "Lithuanian Mardi Gras at Lithuanian Village — Sunday, February 7, doors open at 12 PM. Pancakes, masks, and a short play where spring beats winter.",
     otherLang: "lt",
     otherLangLabel: "Lietuviškai",
     brand: "Lithuanian Mardi Gras",
-    parish: "the Lithuanian Club, Cleveland",
+    parish: "Lithuanian Village, Cleveland",
     organizers:
-      "Hosted at the Lithuanian Club by Cleveland’s Lithuanian community.",
+      "Hosted at Lithuanian Village by Cleveland’s Lithuanian community.",
     title: "Lithuanian Mardi Gras",
     subtitle: "Užgavėnės",
     tagline:
       "The last feast before Lent. Pancakes, masks, and a short play where spring beats winter.",
-    eyebrow: "Sunday, February 7 · Lithuanian Club",
+    eyebrow: "Sunday, February 7 · Lithuanian Village",
     promises: ["Costume parade & contest", "Make your own mask", "Families welcome"],
     when: {
       label: "When",
@@ -23,7 +23,7 @@ export const pages = {
     },
     where: {
       label: "Where",
-      headline: "Lithuanian Club",
+      headline: "Lithuanian Village",
       detail: "877 E. 185th St, Cleveland, Ohio",
     },
     cost: {
@@ -41,13 +41,13 @@ export const pages = {
       "Lithuania’s farewell to winter, held on the eve of Lent — kin to Mardi Gras and Shrove Tuesday. People wear masks, eat pancakes (blynai), and see winter out so spring can begin.",
       "Two figures wrestle: Lašininis, the rich man of winter, and Kanapinis, the lean man of spring. Spring is meant to win. Afterward an effigy called Morė is sent off — traditionally burned — to close the season.",
     ],
-    whyTitle: "First time? Here's how it goes",
+    whyTitle: "First time at Lithuanian Village?",
     why: [
-      "Show up in a mask, or make one at the mask table when you arrive.",
-      "Eat blynai. Lots of them.",
-      "Join the parade and make noise to chase winter out.",
-      "Cheer for spring in the big match, then send Morė off.",
-      "Don't know the customs? No problem. Everything is explained as it happens.",
+      "Lithuanian Village has been home to Cleveland’s Lithuanian community on East 185th Street since 1973. Everyone is welcome; you don’t need to be a member or Lithuanian.",
+      "It’s at 877 E. 185th St in Collinwood. Doors open at 12.",
+      "It’s also home to Gintaras, the restaurant and bar, known for cepelinai, kugelis, and potato pancakes.",
+      "Come in costume, or make a mask at the mask table.",
+      "No need to know the customs. Everything is explained as it happens.",
     ],
     scheduleTitle: "The afternoon",
     scheduleNote: "Doors open at 12 PM. Other times are still being set.",
@@ -120,11 +120,11 @@ export const pages = {
     ],
     visitTitle: "The hall",
     visitIntro:
-      "Sunday, February 7, doors open at 12 PM, at the Lithuanian Club, 877 E. 185th St in Cleveland.",
+      "Sunday, February 7, doors open at 12 PM, at Lithuanian Village, 877 E. 185th St in Cleveland.",
     visit: [
       {
         title: "Address",
-        detail: "Lithuanian Club, 877 E. 185th St, Cleveland, Ohio 44119.",
+        detail: "Lithuanian Village, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Parking",
@@ -167,7 +167,7 @@ export const pages = {
     photos: {
       hallAlt: "Two people in carved wooden goat and witch masks, with a pancake supper behind them.",
       posterAlt:
-        "Illustrated Užgavėnės poster: masked devils, a goat, a bear, a crane, a stork and a wedding party in the snow, with fat Lašininis wrestling lean Kanapinis and the straw Morė behind them. Sunday, February 7, 2027, at the Lithuanian Club.",
+        "Illustrated Užgavėnės poster: masked devils, a goat, a bear, a crane, a stork and a wedding party in the snow, with fat Lašininis wrestling lean Kanapinis and the straw Morė behind them. Sunday, February 7, 2027, at Lithuanian Village.",
       matchAlt:
         "Lašininis, padded and heavy, grappling with lean Kanapinis while families watch from pancake tables.",
       matchCaption: "Lašininis, winter, meets Kanapinis, spring. Spring is supposed to win.",
@@ -213,20 +213,20 @@ export const pages = {
   },
   lt: {
     htmlLang: "lt",
-    documentTitle: "Užgavėnės · vasario 7 d., sekmadienis · Lietuvių klubas",
+    documentTitle: "Užgavėnės · vasario 7 d., sekmadienis · Lithuanian Village",
     description:
       "Užgavėnės Lietuvių klube — vasario 7 d., sekmadienį, durys atsidaro 12 val. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
     otherLang: "en",
     otherLangLabel: "English",
     brand: "Užgavėnės",
-    parish: "Lietuvių klubas, Klyvlendas",
+    parish: "Lithuanian Village, Klyvlendas",
     organizers:
       "Rengia Klyvlendo lietuvių bendruomenė Lietuvių klube.",
     title: "Užgavėnės",
     subtitle: "Paskutinė šventė prieš gavėnią",
     tagline:
       "Paskutinė puota prieš gavėnią. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
-    eyebrow: "Vasario 7 d., sekmadienis · Lietuvių klubas",
+    eyebrow: "Vasario 7 d., sekmadienis · Lithuanian Village",
     promises: ["Kaukių eisena ir konkursas", "Pasidaryk kaukę", "Laukiamos šeimos"],
     when: {
       label: "Kada",
@@ -235,7 +235,7 @@ export const pages = {
     },
     where: {
       label: "Kur",
-      headline: "Lietuvių klubas",
+      headline: "Lithuanian Village",
       detail: "877 E. 185th St, Cleveland, Ohio",
     },
     cost: {
@@ -253,13 +253,13 @@ export const pages = {
       "Lietuviškas žiemos išlydėjimas gavėnios išvakarėse — artimas Mardi Gras ir Shrove Tuesday. Žmonės dėvi kaukes, valgo blynus ir išlydi žiemą, kad galėtų prasidėti pavasaris.",
       "Grumiasi du veikėjai: Lašininis, riebios žiemos vyras, ir Kanapinis, liesas pavasario vyras. Laimėti turi pavasaris. Paskui išlydima iškamša, vadinama Morė — pagal paprotį ji sudeginama — ir sezonas uždaromas.",
     ],
-    whyTitle: "Pirmą kartą? Štai kaip tai vyksta",
+    whyTitle: "Pirmą kartą Lithuanian Village?",
     why: [
-      "Ateikite su kauke arba pasidarykite ją prie kaukių stalo.",
-      "Valgykite blynus. Daug blynų.",
-      "Prisijunkite prie eisenos ir triukšmu vykite žiemą.",
-      "Palaikykite pavasarį dvikovoje, o tada išlydėkite Morę.",
-      "Nežinote papročių? Nieko tokio — viskas paaiškinama vietoje.",
+      "Nuo 1973 m. Lithuanian Village East 185th gatvėje yra Klyvlendo lietuvių bendruomenės namai. Laukiami visi — nebūtina būti nariu ar lietuviu.",
+      "Adresas: 877 E. 185th St, Collinwood. Durys atsidaro 12 val.",
+      "Klube veikia restoranas ir baras „Gintaras“, garsėjantis cepelinais, kugeliu ir bulviniais blynais.",
+      "Ateikite persirengę arba pasidarykite kaukę prie kaukių stalo.",
+      "Papročių žinoti nereikia — viskas paaiškinama vietoje.",
     ],
     scheduleTitle: "Popietė",
     scheduleNote: "Durys atsidaro 12 val. Kiti laikai dar derinami.",
@@ -337,7 +337,7 @@ export const pages = {
       {
         title: "Adresas",
         detail:
-          "Lietuvių klubas, 877 E. 185th St, Cleveland, Ohio 44119.",
+          "Lithuanian Village, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Stovėjimas",
