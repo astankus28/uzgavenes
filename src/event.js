@@ -12,6 +12,7 @@ export const pages = {
       "Hosted at Lithuanian Village by Cleveland’s Lithuanian community.",
     title: "Lithuanian Mardi Gras",
     subtitle: "Užgavėnės",
+    sayIt: { label: "Say it:", sound: "oozh-gah-VAY-ness" },
     tagline:
       "The last feast before Lent. Pancakes, masks, and a short play where spring beats winter.",
     eyebrow: "Sunday, February 7 · Lithuanian Village",

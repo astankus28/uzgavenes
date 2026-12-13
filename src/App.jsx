@@ -82,6 +82,11 @@ function Hero({ onRsvp }) {
         <p className="eyebrow">{page.eyebrow}</p>
         <h1>{page.title}</h1>
         <p className="subtitle">{page.subtitle}</p>
+        {page.sayIt ? (
+          <p className="say-it">
+            {page.sayIt.label} <strong>{page.sayIt.sound}</strong>
+          </p>
+        ) : null}
         <p className="tagline">{page.tagline}</p>
         <ul className="promises">
           {page.promises.map((item) => (

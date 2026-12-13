@@ -751,8 +751,8 @@ h2 {
   background: var(--night);
   box-shadow: 0 0 0 100vmax var(--night);
   clip-path: inset(0 -100vmax);
-  background-image: radial-gradient(rgba(255, 255, 255, 0.55) 1.2px, transparent 1.6px),
-    radial-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 1.4px);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1.2px, transparent 1.6px),
+    radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1.4px);
   background-size: 46px 46px, 29px 29px;
   background-position: 0 0, 13px 17px;
   padding: 3.4rem 0 3.6rem;
@@ -1000,3 +1000,7 @@ summary::before {
 .volunteer-card .btn { align-self: flex-start; }
 @media (max-width: 900px) { .volunteer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .volunteer-grid { grid-template-columns: 1fr; } }
+
+.hero .tagline, .hero .fact-row + *, .hero .say-it { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55); }
+.say-it { margin: 0.5rem 0 0; color: var(--flag-yellow, #fdb913); font-size: 1.05rem; font-style: italic; letter-spacing: 0.02em; }
+.say-it strong { font-style: normal; font-weight: 700; letter-spacing: 0.04em; }
