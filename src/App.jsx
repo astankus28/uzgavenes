@@ -34,6 +34,7 @@ export default function App() {
       <main>
         <Hero onRsvp={() => setRsvpOpen(true)} />
         <About />
+        <Costumes />
         <Schedule />
         <Food />
         <Visit onRsvp={() => setRsvpOpen(true)} />
@@ -189,7 +190,7 @@ function Food() {
   const page = usePage();
   return (
     <section className="band band-food" id="food">
-      <div className="split">
+      <div className="narrow food-layout">
         <div>
           <h2>{page.foodTitle}</h2>
           <p className="lede">{page.foodIntro}</p>
@@ -201,32 +202,37 @@ function Food() {
               </article>
             ))}
           </div>
-          <figure className="match-photo section-photo">
-            <img
-              src={`${import.meta.env.BASE_URL}blynai.jpg`}
-              alt={page.photos.pancakesAlt}
-            />
-            <figcaption>{page.photos.pancakesCaption}</figcaption>
-          </figure>
         </div>
-        <div>
-          <h2>{page.activitiesTitle}</h2>
-          <p className="lede">{page.activitiesIntro}</p>
-          <div className="stack">
-            {page.activities.map((item) => (
-              <article className="card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.detail}</p>
-              </article>
-            ))}
-          </div>
-          <figure className="match-photo section-photo">
-            <img
-              src={`${import.meta.env.BASE_URL}mask-making.jpg`}
-              alt={page.photos.masksAlt}
-            />
-            <figcaption>{page.photos.masksCaption}</figcaption>
-          </figure>
+        <figure className="match-photo section-photo">
+          <img src={`${import.meta.env.BASE_URL}blynai.jpg`} alt={page.photos.pancakesAlt} />
+          <figcaption>{page.photos.pancakesCaption}</figcaption>
+        </figure>
+      </div>
+    </section>
+  );
+}
+
+const COSTUME_PAGES = [
+  "Gemini_Generated_Image_kp1zimkp1zimkp1z (2).jpeg",
+  "Gemini_Generated_Image_kp1zimkp1zimkp1z (3).jpeg",
+];
+
+function Costumes() {
+  const page = usePage();
+  return (
+    <section className="band band-costumes" id="costumes">
+      <div className="narrow">
+        <h2>{page.costumesTitle}</h2>
+        <p className="lede">{page.costumesIntro}</p>
+        <div className="costume-pages">
+          {COSTUME_PAGES.map((file, index) => {
+            const src = `${import.meta.env.BASE_URL}${encodeURIComponent(file)}`;
+            return (
+              <a key={file} href={src} target="_blank" rel="noreferrer">
+                <img src={src} alt={page.costumePageAlt[index]} loading="lazy" />
+              </a>
+            );
+          })}
         </div>
       </div>
     </section>
