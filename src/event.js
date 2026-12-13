@@ -43,9 +43,9 @@ export const pages = {
     ],
     whyTitle: "First time at Lithuanian Village?",
     why: [
-      "Lithuanian Village has been home to Cleveland’s Lithuanian community on East 185th Street since 1973. Everyone is welcome; you don’t need to be a member or Lithuanian.",
+      "Lithuanian Village has been home to Cleveland’s Lithuanian community on East 185th Street since 1973. It includes the Lithuanian Club and Gintaras, the restaurant and bar known for cepelinai, kugelis, and potato pancakes.",
+      "Everyone is welcome; you don’t need to be a member or Lithuanian.",
       "It’s at 877 E. 185th St in Collinwood. Doors open at 12.",
-      "It’s also home to Gintaras, the restaurant and bar, known for cepelinai, kugelis, and potato pancakes.",
       "Come in costume, or make a mask at the mask table.",
       "No need to know the customs. Everything is explained as it happens.",
     ],
@@ -255,9 +255,9 @@ export const pages = {
     ],
     whyTitle: "Pirmą kartą Lithuanian Village?",
     why: [
-      "Nuo 1973 m. Lithuanian Village East 185th gatvėje yra Klyvlendo lietuvių bendruomenės namai. Laukiami visi — nebūtina būti nariu ar lietuviu.",
+      "Nuo 1973 m. Lithuanian Village East 185th gatvėje yra Klyvlendo lietuvių bendruomenės namai. Čia veikia Lietuvių klubas ir restoranas bei baras „Gintaras“, garsėjantis cepelinais, kugeliu ir bulviniais blynais.",
+      "Laukiami visi — nebūtina būti nariu ar lietuviu.",
       "Adresas: 877 E. 185th St, Collinwood. Durys atsidaro 12 val.",
-      "Klube veikia restoranas ir baras „Gintaras“, garsėjantis cepelinais, kugeliu ir bulviniais blynais.",
       "Ateikite persirengę arba pasidarykite kaukę prie kaukių stalo.",
       "Papročių žinoti nereikia — viskas paaiškinama vietoje.",
     ],
