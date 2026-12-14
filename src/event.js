@@ -25,7 +25,7 @@ export const pages = {
     where: {
       label: "Where",
       headline: "Lithuanian Village",
-      detail: "877 E. 185th St · Upstairs hall",
+      detail: "877 E. 185th St · Ballroom",
     },
     cost: {
       label: "Cost",
@@ -118,11 +118,11 @@ export const pages = {
     ],
     visitTitle: "The hall",
     visitIntro:
-      "Sunday, February 7, doors open at 12 PM, in the upstairs hall at Lithuanian Village, 877 E. 185th St in Cleveland.",
+      "Sunday, February 7, doors open at 12 PM, in the ballroom at Lithuanian Village, 877 E. 185th St in Cleveland.",
     visit: [
       {
         title: "Address",
-        detail: "Lithuanian Village, upstairs hall, 877 E. 185th St, Cleveland, Ohio 44119.",
+        detail: "Lithuanian Village ballroom, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Parking",
@@ -235,7 +235,7 @@ export const pages = {
     where: {
       label: "Kur",
       headline: "Lietuvių Namai",
-      detail: "877 E. 185th St · Viršutinė salė",
+      detail: "877 E. 185th St · Lietuvių Namų salė",
     },
     cost: {
       label: "Kaina",
@@ -333,7 +333,7 @@ export const pages = {
       {
         title: "Adresas",
         detail:
-          "Lietuvių Namai (Lithuanian Village), viršutinė salė, 877 E. 185th St, Cleveland, Ohio 44119.",
+          "Lietuvių Namų salė (Lithuanian Village), 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Stovėjimas",
