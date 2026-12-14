@@ -3,7 +3,7 @@ export const pages = {
     htmlLang: "en",
     documentTitle: "Lithuanian Mardi Gras · Sunday, February 7 · Lithuanian Village",
     description:
-      "Lithuanian Mardi Gras at Lithuanian Village — Sunday, February 7, doors open at 12 PM. Pancakes, masks, and a short play where spring beats winter.",
+      "Lithuanian Mardi Gras at Lithuanian Village — Sunday, February 7, doors open at 12 PM. Pancakes, masks, and a tug-of-war where spring beats winter.",
     otherLang: "lt",
     otherLangLabel: "Lietuviškai",
     brand: "Lithuanian Mardi Gras",
@@ -14,7 +14,7 @@ export const pages = {
     subtitle: "Užgavėnės",
     sayIt: { label: "Say it:", sound: "oozh-gah-VAY-ness" },
     tagline:
-      "The last feast before Lent. Pancakes, masks, and a short play where spring beats winter.",
+      "The last feast before Lent. Pancakes, masks, and a tug-of-war where spring beats winter.",
     eyebrow: "Sunday, February 7 · Lithuanian Village",
     promises: ["Costume parade & contest", "Make your own mask", "Families welcome"],
     when: {
@@ -25,7 +25,7 @@ export const pages = {
     where: {
       label: "Where",
       headline: "Lithuanian Village",
-      detail: "877 E. 185th St, Cleveland, Ohio",
+      detail: "877 E. 185th St · Upstairs hall",
     },
     cost: {
       label: "Cost",
@@ -51,54 +51,23 @@ export const pages = {
       "No need to know the customs. Everything is explained as it happens.",
     ],
     scheduleTitle: "The afternoon",
-    scheduleNote: "Doors open at 12 PM. Other times are still being set.",
+    scheduleNote: "Doors open at 12 PM. Times after lunch are approximate.",
     schedule: [
-      {
-        time: "12:00 PM",
-        title: "Doors open & mask making",
-        detail:
-          "Make a mask at the craft table, or come already dressed. Blynai start on the griddle.",
-      },
-      {
-        time: "Time TBA",
-        title: "Chasing winter out",
-        detail:
-          "Masked characters burst in with drums, bells and noise. A short welcome explains Užgavėnės for first-timers.",
-      },
-      {
-        time: "Time TBA",
-        title: "Costume parade",
-        detail:
-          "Musicians lead a masked procession through the hall: devils, witches, goats, bears, cranes, a mock wedding party, and whatever you brought from home.",
-      },
-      {
-        time: "Time TBA",
-        title: "Pancake feast",
-        detail:
-          "Blynai with jam, sour cream, and savory toppings. Tradition says to eat well today.",
-      },
-      {
-        time: "Time TBA",
-        title: "Costume contest",
-        detail:
-          "Prizes for best traditional mask, scariest, best kids’ costume, and best group or family.",
-      },
-      {
-        time: "Time TBA",
-        title: "Winter vs. spring",
-        detail:
-          "Lašininis wrestles Kanapinis. The match is staged, and spring is supposed to win.",
-      },
-      {
-        time: "Time TBA",
-        title: "Morė send-off at dusk",
-        detail:
-          "Winter’s effigy is sent off to close the day. An outdoor fire only if the club’s rules and the weather allow — otherwise a contained indoor ritual.",
-      },
+      { time: "12:00 PM", title: "Doors open", detail: "Settle in with appetizers for sale, like fried bread with cheese and pončkai, and make a mask at the mask table." },
+      { time: "1:00 PM", title: "Lunch", detail: "A short welcome, then blynai and lunch. Tradition says to eat well today." },
+      { time: "2:00 PM", title: "Costume contest", detail: "Show off your mask. Prizes for best traditional mask, scariest, best kids’ costume, and best group or family." },
+      { time: "2:30 PM", title: "Tug-of-war: Winter vs. Spring", detail: "Team Lašininis (winter) against Team Kanapinis (spring). Spring is supposed to win." },
+      { time: "3:00 PM", title: "Dancing", detail: "Circle dances, folk music, and dancing for everyone, for a couple of hours." },
+      { time: "5:00 PM", title: "Morė send-off", detail: "Winter’s straw effigy is sent off to close the program." },
+      { time: "After", title: "Stay awhile", detail: "The bar stays open. Hang around and keep celebrating." },
     ],
     foodTitle: "Food and drinks",
-    foodIntro: "Food and drinks are for sale at the club. Menu coming soon.",
+    foodIntro: "Appetizers from noon, lunch at 1. Food and drinks are for sale at the club; full menu coming soon.",
     food: [
+      {
+        title: "Appetizers",
+        detail: "Fried bread with cheese, pončkai (Lithuanian doughnuts), and more, for sale from noon.",
+      },
       {
         title: "Pancakes (blynai)",
         detail: "The heart of Užgavėnės. Eat as many as you can before Lent.",
@@ -141,19 +110,19 @@ export const pages = {
       { title: "Blynai kitchen", detail: "Mix, flip, and serve pancakes with the kitchen crew." },
       { title: "Setup and cleanup", detail: "Decorate the hall in the morning or help put it back after." },
       { title: "Welcome table", detail: "Greet guests and point first-timers in the right direction." },
-      { title: "Musicians", detail: "Drums, accordion, fiddle, anything loud. You lead the costume parade." },
-      { title: "Lašininis and Kanapinis", detail: "Play winter or spring in the big match. Hamming it up required." },
+      { title: "Musicians", detail: "Drums, accordion, fiddle, anything. Play for the dancing and keep the hall loud." },
+      { title: "Lašininis and Kanapinis", detail: "Captain Team Winter or Team Spring in the tug-of-war. Hamming it up required." },
       { title: "Masked characters", detail: "Dress as a devil, goat, bear, or witch and chase winter out." },
       { title: "Morė builders", detail: "Help build the straw Morė in the weeks before the event." },
       { title: "Contest judges", detail: "Pick the winners of the costume contest." },
     ],
     visitTitle: "The hall",
     visitIntro:
-      "Sunday, February 7, doors open at 12 PM, at Lithuanian Village, 877 E. 185th St in Cleveland.",
+      "Sunday, February 7, doors open at 12 PM, in the upstairs hall at Lithuanian Village, 877 E. 185th St in Cleveland.",
     visit: [
       {
         title: "Address",
-        detail: "Lithuanian Village, 877 E. 185th St, Cleveland, Ohio 44119.",
+        detail: "Lithuanian Village, upstairs hall, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Parking",
@@ -245,7 +214,7 @@ export const pages = {
     htmlLang: "lt",
     documentTitle: "Užgavėnės · vasario 7 d., sekmadienis · Lithuanian Village",
     description:
-      "Užgavėnės Lietuvių klube — vasario 7 d., sekmadienį, durys atsidaro 12 val. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
+      "Užgavėnės Lietuvių klube — vasario 7 d., sekmadienį, durys atsidaro 12 val. Blynai, kaukės ir virvės traukimas, kuriame pavasaris nugali žiemą.",
     otherLang: "en",
     otherLangLabel: "English",
     brand: "Užgavėnės",
@@ -255,7 +224,7 @@ export const pages = {
     title: "Užgavėnės",
     subtitle: "Paskutinė šventė prieš gavėnią",
     tagline:
-      "Paskutinė puota prieš gavėnią. Blynai, kaukės ir trumpas vaidinimas, kuriame pavasaris nugali žiemą.",
+      "Paskutinė puota prieš gavėnią. Blynai, kaukės ir virvės traukimas, kuriame pavasaris nugali žiemą.",
     eyebrow: "Vasario 7 d., sekmadienis · Lithuanian Village",
     promises: ["Kaukių eisena ir konkursas", "Pasidaryk kaukę", "Laukiamos šeimos"],
     when: {
@@ -265,8 +234,8 @@ export const pages = {
     },
     where: {
       label: "Kur",
-      headline: "Lithuanian Village",
-      detail: "877 E. 185th St, Cleveland, Ohio",
+      headline: "Lietuvių Namai",
+      detail: "877 E. 185th St · Viršutinė salė",
     },
     cost: {
       label: "Kaina",
@@ -292,54 +261,23 @@ export const pages = {
       "Papročių žinoti nereikia — viskas paaiškinama vietoje.",
     ],
     scheduleTitle: "Popietė",
-    scheduleNote: "Durys atsidaro 12 val. Kiti laikai dar derinami.",
+    scheduleNote: "Durys atsidaro 12 val. Laikai po pietų apytiksliai.",
     schedule: [
-      {
-        time: "12.00 val.",
-        title: "Durys atsidaro, kaukių dirbtuvės",
-        detail:
-          "Pasidarykite kaukę prie kaukių stalo arba ateikite jau persirengę. Kepami pirmieji blynai.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Žiemos vijimas",
-        detail:
-          "Persirengėliai įsiveržia su būgnais, varpeliais ir triukšmu. Trumpai paaiškiname, kas yra Užgavėnės.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Persirengėlių eisena",
-        detail:
-          "Muzikantai veda kaukėtų eiseną per salę: velniai, raganos, ožiai, meškos, gervės, vestuvininkai ir visi, ką atsinešėte iš namų.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Blynų puota",
-        detail:
-          "Blynai su uogiene, grietine ir sūriais priedais. Pagal paprotį šiandien valgoma sočiai.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Kaukių konkursas",
-        detail:
-          "Prizai už geriausią tradicinę kaukę, baisiausią, geriausią vaiko kostiumą ir geriausią grupę ar šeimą.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Žiema prieš pavasarį",
-        detail:
-          "Lašininis imasi Kanapinio. Vaidinimas sustatytas, ir pavasaris turi laimėti.",
-      },
-      {
-        time: "Laikas bus",
-        title: "Morės išlydėjimas sutemus",
-        detail:
-          "Išlydima žiemos iškamša, ir diena baigiasi. Lauko ugnis tik jei leidžia klubo taisyklės ir oras — kitaip apeiga vyksta viduje.",
-      },
+      { time: "12.00 val.", title: "Durys atsidaro", detail: "Įsikurkite su užkandžiais — kepta duona su sūriu, pončkos — ir pasidarykite kaukę prie kaukių stalo." },
+      { time: "13.00 val.", title: "Pietūs", detail: "Trumpas pasveikinimas, tada blynai ir pietūs. Pagal paprotį šiandien valgoma sočiai." },
+      { time: "14.00 val.", title: "Kaukių konkursas", detail: "Parodykite savo kaukę. Prizai už geriausią tradicinę kaukę, baisiausią, geriausią vaiko kostiumą ir geriausią grupę ar šeimą." },
+      { time: "14.30 val.", title: "Virvės traukimas: žiema prieš pavasarį", detail: "Lašininio (žiemos) komanda prieš Kanapinio (pavasario) komandą. Laimėti turi pavasaris." },
+      { time: "15.00 val.", title: "Šokiai", detail: "Rateliai, liaudies muzika ir šokiai visiems porą valandų." },
+      { time: "17.00 val.", title: "Morės išlydėjimas", detail: "Išlydima žiemos šiaudinė iškamša, ir programa baigiasi." },
+      { time: "Vėliau", title: "Pabūkite ilgiau", detail: "Baras dirba toliau. Likite ir švęskite." },
     ],
     foodTitle: "Maistas ir gėrimai",
-    foodIntro: "Maistas ir gėrimai parduodami klube. Meniu netrukus.",
+    foodIntro: "Užkandžiai nuo vidurdienio, pietūs 13 val. Maistas ir gėrimai parduodami klube; visas meniu netrukus.",
     food: [
+      {
+        title: "Užkandžiai",
+        detail: "Kepta duona su sūriu, pončkos ir kiti užkandžiai, parduodami nuo vidurdienio.",
+      },
       {
         title: "Blynai",
         detail: "Užgavėnių širdis. Valgykite, kiek telpa, prieš gavėnią.",
@@ -382,8 +320,8 @@ export const pages = {
       { title: "Blynų virtuvė", detail: "Maišykite, kepkite ir patiekite blynus kartu su virtuvės komanda." },
       { title: "Paruošimas ir tvarkymas", detail: "Papuoškite salę ryte arba padėkite sutvarkyti po šventės." },
       { title: "Pasitikimo stalas", detail: "Pasitikite svečius ir padėkite atvykusiems pirmą kartą." },
-      { title: "Muzikantai", detail: "Būgnai, armonika, smuikas — kuo garsiau. Jūs vedate persirengėlių eiseną." },
-      { title: "Lašininis ir Kanapinis", detail: "Suvaidinkite žiemą arba pavasarį didžiojoje dvikovoje." },
+      { title: "Muzikantai", detail: "Būgnai, armonika, smuikas — bet kas. Grokite šokiams ir triukšmui." },
+      { title: "Lašininis ir Kanapinis", detail: "Vadovaukite žiemos arba pavasario komandai virvės traukime." },
       { title: "Persirengėliai", detail: "Persirenkite velniu, ožiu, meška ar ragana ir vykite žiemą." },
       { title: "Morės statytojai", detail: "Padėkite pastatyti šiaudinę Morę prieš šventę." },
       { title: "Konkurso komisija", detail: "Išrinkite kaukių konkurso nugalėtojus." },
@@ -395,7 +333,7 @@ export const pages = {
       {
         title: "Adresas",
         detail:
-          "Lithuanian Village, 877 E. 185th St, Cleveland, Ohio 44119.",
+          "Lietuvių Namai (Lithuanian Village), viršutinė salė, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Stovėjimas",
