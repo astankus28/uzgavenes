@@ -155,10 +155,6 @@ export const pages = {
         q: "How do tickets and RSVP work?",
         a: "Admission details are coming soon. Food and drinks, including alcohol, are for sale at the event. RSVP and table reservations open soon; questions go to info@uzgavenes.com.",
       },
-      {
-        q: "Will Morė be burned?",
-        a: "Only if the club’s rules and the weather allow an outdoor fire. Otherwise the send-off stays indoors.",
-      },
     ],
     footerJoiner: " at ",
     footerNote: "",
@@ -365,10 +361,6 @@ export const pages = {
       {
         q: "Kaip veikia bilietai ir registracija?",
         a: "Informacija apie įėjimą netrukus. Maistas ir gėrimai, taip pat alkoholiniai, parduodami renginyje. Registracija ir stalų rezervacija netrukus; klausimus siųskite info@uzgavenes.com.",
-      },
-      {
-        q: "Ar Morė bus deginama?",
-        a: "Tik jei klubo taisyklės ir oras leidžia lauko ugnį. Kitaip išlydėjimas lieka viduje.",
       },
     ],
     footerJoiner: " · ",
