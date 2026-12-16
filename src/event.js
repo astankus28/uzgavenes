@@ -16,7 +16,7 @@ export const pages = {
     tagline:
       "The last feast before Lent. Pancakes, masks, and a tug-of-war where spring beats winter.",
     eyebrow: "Sunday, February 7 · Lithuanian Village",
-    promises: ["Costume parade & contest", "Make your own mask", "Families welcome"],
+    promises: ["Costume contest", "Make your own mask", "Families welcome"],
     when: {
       label: "When",
       headline: "Sunday, February 7",
@@ -40,7 +40,7 @@ export const pages = {
     aboutTitle: "What is Užgavėnės?",
     about: [
       "Lithuania’s farewell to winter, held on the eve of Lent — kin to Mardi Gras and Shrove Tuesday. People wear masks, eat pancakes (blynai), and see winter out so spring can begin.",
-      "Two figures wrestle: Lašininis, the rich man of winter, and Kanapinis, the lean man of spring. Spring is meant to win. Afterward an effigy called Morė is sent off — traditionally burned — to close the season.",
+      "Two sides meet in a tug-of-war: Lašininis, the rich man of winter, and Kanapinis, the lean man of spring. Spring is meant to win. Afterward an effigy called Morė is sent off to close the afternoon.",
     ],
     whyTitle: "First time at Lithuanian Village?",
     why: [
@@ -105,6 +105,8 @@ export const pages = {
     volunteerIntro:
       "Užgavėnės takes a lot of hands. Pick a job, tap the button, and send us a quick email. We'll follow up with details.",
     volunteerButton: "I'll help",
+    volunteerMailSubject: "Volunteer: {title}",
+    volunteerMailBody: "I'd like to help with: {title}\n\nName:\nPhone:\n",
     volunteerJobs: [
       { title: "Mask table", detail: "Help guests make paper masks when doors open at 12." },
       { title: "Blynai kitchen", detail: "Mix, flip, and serve pancakes with the kitchen crew." },
@@ -116,7 +118,7 @@ export const pages = {
       { title: "Morė builders", detail: "Help build the straw Morė in the weeks before the event." },
       { title: "Contest judges", detail: "Pick the winners of the costume contest." },
     ],
-    visitTitle: "The hall",
+    visitTitle: "The ballroom",
     visitIntro:
       "Sunday, February 7, doors open at 12 PM, in the ballroom at Lithuanian Village, 877 E. 185th St in Cleveland.",
     visit: [
@@ -172,7 +174,7 @@ export const pages = {
       pancakesCaption: "Blynai with jam and sour cream.",
       masksAlt:
         "A parent and child painting a paper face mask at a table, with other families eating behind them.",
-      masksCaption: "Paper masks at the table before the parade.",
+      masksCaption: "Paper masks at the table before the costume contest.",
     },
     ui: {
       skip: "Skip to content",
@@ -186,17 +188,18 @@ export const pages = {
         { href: "#visit", label: "Visit" },
         { href: "#faq", label: "FAQ" },
       ],
-      rsvp: "RSVP",
-      saveSpot: "Save a spot",
+      rsvp: "Email us",
+      saveSpot: "Email us",
       whatLink: "What’s Užgavėnės?",
       contact: "Contact",
       email: "Email",
-      phone: "Parish office phone",
-      holdTable: "Hold a table",
+      phone: "Phone",
+      holdTable: "Email us",
+      emailUs: "Email us",
       close: "Close",
       holdTitle: "RSVP & tables",
       thanks:
-        "Thanks, {name}. This form does not send yet. Email {email} or call the parish office at {phone}.",
+        "Thanks, {name}. Email {email}.",
       modalNote:
         "RSVP and table reservations open soon. Questions? Email us:",
       name: "Name",
@@ -210,19 +213,19 @@ export const pages = {
     htmlLang: "lt",
     documentTitle: "Užgavėnės · vasario 7 d., sekmadienis · Lithuanian Village",
     description:
-      "Užgavėnės Lietuvių klube — vasario 7 d., sekmadienį, durys atsidaro 12 val. Blynai, kaukės ir virvės traukimas, kuriame pavasaris nugali žiemą.",
+      "Užgavėnės Lithuanian Village — vasario 7 d., sekmadienį, durys atsidaro 12 val. Blynai, kaukės ir virvės traukimas, kuriame pavasaris nugali žiemą.",
     otherLang: "en",
     otherLangLabel: "English",
     brand: "Užgavėnės",
     parish: "Lithuanian Village, Klyvlendas",
     organizers:
-      "Rengia Klyvlendo lietuvių bendruomenė Lietuvių klube.",
+      "Rengia Klyvlendo lietuvių bendruomenė Lithuanian Village.",
     title: "Užgavėnės",
     subtitle: "Paskutinė šventė prieš gavėnią",
     tagline:
       "Paskutinė puota prieš gavėnią. Blynai, kaukės ir virvės traukimas, kuriame pavasaris nugali žiemą.",
     eyebrow: "Vasario 7 d., sekmadienis · Lithuanian Village",
-    promises: ["Kaukių eisena ir konkursas", "Pasidaryk kaukę", "Laukiamos šeimos"],
+    promises: ["Kaukių konkursas", "Pasidaryk kaukę", "Laukiamos šeimos"],
     when: {
       label: "Kada",
       headline: "Vasario 7 d., sekmadienis",
@@ -230,8 +233,8 @@ export const pages = {
     },
     where: {
       label: "Kur",
-      headline: "Lietuvių Namai",
-      detail: "877 E. 185th St · Lietuvių Namų salė",
+      headline: "Lithuanian Village",
+      detail: "877 E. 185th St · ballroom",
     },
     cost: {
       label: "Kaina",
@@ -246,7 +249,7 @@ export const pages = {
     aboutTitle: "Kas yra Užgavėnės?",
     about: [
       "Lietuviškas žiemos išlydėjimas gavėnios išvakarėse — artimas Mardi Gras ir Shrove Tuesday. Žmonės dėvi kaukes, valgo blynus ir išlydi žiemą, kad galėtų prasidėti pavasaris.",
-      "Grumiasi du veikėjai: Lašininis, riebios žiemos vyras, ir Kanapinis, liesas pavasario vyras. Laimėti turi pavasaris. Paskui išlydima iškamša, vadinama Morė — pagal paprotį ji sudeginama — ir sezonas uždaromas.",
+      "Dvi pusės susitinka virvės traukime: Lašininis, riebios žiemos vyras, ir Kanapinis, liesas pavasario vyras. Laimėti turi pavasaris. Paskui išlydima iškamša, vadinama Morė, ir popietė uždaroma.",
     ],
     whyTitle: "Pirmą kartą Lithuanian Village?",
     why: [
@@ -311,6 +314,8 @@ export const pages = {
     volunteerIntro:
       "Užgavėnėms reikia daug rankų. Išsirinkite darbą, paspauskite mygtuką ir parašykite mums. Susisieksime su detalėmis.",
     volunteerButton: "Padėsiu",
+    volunteerMailSubject: "Savanoris: {title}",
+    volunteerMailBody: "Norėčiau padėti: {title}\n\nVardas:\nTelefonas:\n",
     volunteerJobs: [
       { title: "Kaukių stalas", detail: "Padėkite svečiams pasidaryti popierines kaukes nuo 12 val." },
       { title: "Blynų virtuvė", detail: "Maišykite, kepkite ir patiekite blynus kartu su virtuvės komanda." },
@@ -322,14 +327,14 @@ export const pages = {
       { title: "Morės statytojai", detail: "Padėkite pastatyti šiaudinę Morę prieš šventę." },
       { title: "Konkurso komisija", detail: "Išrinkite kaukių konkurso nugalėtojus." },
     ],
-    visitTitle: "Salė",
+    visitTitle: "Ballroom",
     visitIntro:
-      "Vasario 7 d., sekmadienį, durys atsidaro 12 val., Lietuvių klube, 877 E. 185th St, Klyvlende.",
+      "Vasario 7 d., sekmadienį, durys atsidaro 12 val., Lithuanian Village ballroom, 877 E. 185th St, Klyvlende.",
     visit: [
       {
         title: "Adresas",
         detail:
-          "Lietuvių Namų salė (Lithuanian Village), 877 E. 185th St, Cleveland, Ohio 44119.",
+          "Lithuanian Village ballroom, 877 E. 185th St, Cleveland, Ohio 44119.",
       },
       {
         title: "Stovėjimas",
@@ -337,7 +342,7 @@ export const pages = {
       },
       {
         title: "Kaip atvykti",
-        detail: "Klubas yra East 185th Street, Collinwood.",
+        detail: "Lithuanian Village yra East 185th Street, Collinwood.",
       },
     ],
     faqTitle: "Klausimai",
@@ -368,7 +373,7 @@ export const pages = {
     photos: {
       hallAlt: "Du žmonės su drožtinėmis ožio ir raganos kaukėmis, už jų — blynų vakarienė.",
       posterAlt:
-        "Iliustruotas Užgavėnių plakatas: kaukėti velniai, ožys, meška, gervė, gandras ir vestuvininkai sniege, riebus Lašininis grumiasi su liesu Kanapiniu, už jų šiaudinė Morė. 2027 m. vasario 7 d., sekmadienis, Lietuvių klubas.",
+        "Iliustruotas Užgavėnių plakatas: kaukėti velniai, ožys, meška, gervė, gandras ir vestuvininkai sniege, riebus Lašininis grumiasi su liesu Kanapiniu, už jų šiaudinė Morė. 2027 m. vasario 7 d., sekmadienis, Lithuanian Village.",
       matchAlt:
         "Storas Lašininis grumiasi su liesu Kanapiniu, o šeimos žiūri nuo blynų stalų.",
       matchCaption: "Lašininis, žiema, susitinka Kanapinį, pavasarį. Laimėti turi pavasaris.",
@@ -379,7 +384,7 @@ export const pages = {
       pancakesCaption: "Blynai su uogiene ir grietine.",
       masksAlt:
         "Tėvas ir vaikas prie stalo tapo popierinę veido kaukę, už jų kitos šeimos valgo.",
-      masksCaption: "Popierinės kaukės prie stalo prieš eiseną.",
+      masksCaption: "Popierinės kaukės prie stalo prieš konkursą.",
     },
     ui: {
       skip: "Pereiti prie turinio",
@@ -393,17 +398,17 @@ export const pages = {
         { href: "#visit", label: "Salė" },
         { href: "#faq", label: "Klausimai" },
       ],
-      rsvp: "Registracija",
-      saveSpot: "Užsiimti vietą",
+      rsvp: "Rašykite mums",
+      saveSpot: "Rašykite mums",
       whatLink: "Kas yra Užgavėnės?",
       contact: "Kontaktai",
       email: "El. paštas",
-      phone: "Parapijos raštinės telefonas",
-      holdTable: "Užlaikyti stalą",
+      phone: "Telefonas",
+      holdTable: "Rašykite mums",
+      emailUs: "Rašykite mums",
       close: "Uždaryti",
       holdTitle: "Registracija ir stalai",
-      thanks:
-        "Ačiū, {name}. Ši forma dar nieko nesiunčia. Rašykite {email} arba skambinkite į parapijos raštinę {phone}.",
+      thanks: "Ačiū, {name}. Rašykite {email}.",
       modalNote:
         "Registracija ir stalų rezervacija netrukus. Klausimai? Rašykite:",
       name: "Vardas",

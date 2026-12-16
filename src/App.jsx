@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import { pages, readLang, writeLang } from "./event.js";
 
 const PageContext = createContext(pages.en);
@@ -9,7 +9,6 @@ function usePage() {
 
 export default function App() {
   const [lang, setLang] = useState(readLang);
-  const [rsvpOpen, setRsvpOpen] = useState(false);
   const page = pages[lang];
 
   useEffect(() => {
@@ -30,24 +29,23 @@ export default function App() {
       <a className="skip" href="#what">
         {page.ui.skip}
       </a>
-      <Header onRsvp={() => setRsvpOpen(true)} onSwitchLang={switchLang} />
+      <Header onSwitchLang={switchLang} />
       <main>
-        <Hero onRsvp={() => setRsvpOpen(true)} />
+        <Hero />
         <About />
         <Costumes />
         <Schedule />
         <Food />
         <Volunteer />
-        <Visit onRsvp={() => setRsvpOpen(true)} />
+        <Visit />
         <Faq />
       </main>
       <Footer />
-      {rsvpOpen ? <RsvpDialog onClose={() => setRsvpOpen(false)} /> : null}
     </PageContext.Provider>
   );
 }
 
-function Header({ onRsvp, onSwitchLang }) {
+function Header({ onSwitchLang }) {
   const page = usePage();
   return (
     <header className="site-header">
@@ -66,15 +64,15 @@ function Header({ onRsvp, onSwitchLang }) {
         <button className="lang-switch" type="button" onClick={onSwitchLang}>
           {page.otherLangLabel}
         </button>
-        <button className="btn btn-solid" type="button" onClick={onRsvp}>
-          {page.ui.rsvp}
-        </button>
+        <a className="btn btn-solid" href={`mailto:${page.contact.email}`}>
+          {page.ui.emailUs}
+        </a>
       </div>
     </header>
   );
 }
 
-function Hero({ onRsvp }) {
+function Hero() {
   const page = usePage();
   return (
     <section className="hero" id="top">
@@ -99,9 +97,9 @@ function Hero({ onRsvp }) {
           <Fact label={page.cost.label} headline={page.cost.headline} detail={page.cost.detail} />
         </div>
         <div className="cta-row">
-          <button className="btn btn-solid" type="button" onClick={onRsvp}>
-            {page.ui.saveSpot}
-          </button>
+          <a className="btn btn-solid" href={`mailto:${page.contact.email}`}>
+            {page.ui.emailUs}
+          </a>
           <a className="btn btn-ghost" href="#what">
             {page.ui.whatLink}
           </a>
@@ -267,9 +265,11 @@ function Volunteer() {
         <p className="lede">{page.volunteerIntro}</p>
         <div className="volunteer-grid">
           {page.volunteerJobs.map((job) => {
-            const subject = encodeURIComponent(`Volunteer: ${job.title}`);
+            const subject = encodeURIComponent(
+              page.volunteerMailSubject.replace("{title}", job.title),
+            );
             const body = encodeURIComponent(
-              `I'd like to help with: ${job.title}\n\nName:\nPhone:\n`,
+              page.volunteerMailBody.replace("{title}", job.title),
             );
             return (
               <article className="card volunteer-card" key={job.title}>
@@ -290,7 +290,7 @@ function Volunteer() {
   );
 }
 
-function Visit({ onRsvp }) {
+function Visit() {
   const page = usePage();
   return (
     <section className="band band-visit" id="visit">
@@ -314,9 +314,9 @@ function Visit({ onRsvp }) {
                 {page.ui.phone} <span className="mono">{page.contact.phone}</span>
               </p>
             ) : null}
-            <button className="btn btn-solid" type="button" onClick={onRsvp}>
-              {page.ui.holdTable}
-            </button>
+            <a className="btn btn-solid" href={`mailto:${page.contact.email}`}>
+              {page.ui.emailUs}
+            </a>
           </article>
         </div>
       </div>
@@ -364,84 +364,6 @@ function Footer() {
         ) : null}
       </div>
     </footer>
-  );
-}
-
-function RsvpDialog({ onClose }) {
-  const page = usePage();
-  const titleId = useId();
-  const nameRef = useRef(null);
-  const closeRef = useRef(null);
-  const [sent, setSent] = useState(null);
-
-  useEffect(() => {
-    const previous = document.activeElement;
-    const onKey = (eventKey) => {
-      if (eventKey.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
-    document.body.classList.add("modal-open");
-    nameRef.current?.focus();
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      document.body.classList.remove("modal-open");
-      if (previous instanceof HTMLElement) previous.focus();
-    };
-  }, [onClose]);
-
-  useEffect(() => {
-    if (sent) closeRef.current?.focus();
-  }, [sent]);
-
-  function onSubmit(formEvent) {
-    formEvent.preventDefault();
-    const data = new FormData(formEvent.currentTarget);
-    setSent(String(data.get("name") || "").trim());
-  }
-
-  return (
-    <div className="modal-backdrop" onMouseDown={onClose}>
-      <div
-        className="modal"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby={titleId}
-        onMouseDown={(mouseEvent) => mouseEvent.stopPropagation()}
-      >
-        <button
-          ref={closeRef}
-          className="modal-close"
-          type="button"
-          aria-label={page.ui.close}
-          onClick={onClose}
-        >
-          ×
-        </button>
-        <h2 id={titleId}>{page.ui.holdTitle}</h2>
-        <p className="modal-note">{page.ui.modalNote}</p>
-        <a className="btn btn-solid btn-wide" href={`mailto:${page.contact.email}`}>
-          {page.contact.email}
-        </a>
-      </div>
-    </div>
-  );
-}
-
-function Thanks({ name }) {
-  const page = usePage();
-  const [beforeName, afterName] = page.ui.thanks.split("{name}");
-  const [beforeEmail, afterEmail] = afterName.split("{email}");
-  const [beforePhone, afterPhone] = afterEmail.split("{phone}");
-  return (
-    <p className="thanks">
-      {beforeName}
-      {name}
-      {beforeEmail}
-      <span className="mono">{page.contact.email}</span>
-      {beforePhone}
-      <span className="mono">{page.contact.phone}</span>
-      {afterPhone}
-    </p>
   );
 }
 
